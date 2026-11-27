@@ -3563,7 +3563,7 @@
     "reqper": 5000,
     "reqlea": 4800,
     "effectName": "Crude Copiers (Pantaloons)",
-    "effects": "Crude Copiers (Pantaloons): 15% chance to proc 850 Holy damage; +450 damage per Bartelby's Scribbles's set item worn; +800 damage vs Hard raids; +1,000 Magic; +200 more Magic per Bartelby's Scribbles Pantaloons owned (max 5)\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 9+: 20% chance to proc 250 Holy damage and change your base damage type to Holy\nLight Armor: +0.2% Evasion",
+    "effects": "Crude Copiers (Pantaloons): 15% chance to proc 850 Holy damage; +450 damage per Bartelby's Scribbles's set item worn; +800 damage vs Hard raids; +1,000 Magic; +200 more Magic per Bartelby's Scribbles Pantaloons owned (max 5)\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 8+: 20% chance to proc 250 Holy damage and change your base damage type to Holy\nLight Armor: +0.2% Evasion",
     "xOffset": 60,
     "yOffset": 185,
     "layer": "pants",
@@ -8157,7 +8157,7 @@
     "reqper": 5800,
     "reqlea": 5800,
     "effectName": "Crude Copiers (Decoder)",
-    "effects": "+3 Tiers of 'Elemental Expertise - Holy'; +5% Dark Resistance +1,000 Magic\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 9+: 20% chance to proc 250 Holy damage and change your base damage type to Holy",
+    "effects": "+3 Tiers of 'Elemental Expertise - Holy'; +5% Dark Resistance +1,000 Magic\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 8+: 20% chance to proc 250 Holy damage and change your base damage type to Holy",
     "xOffset": 60,
     "yOffset": 185,
     "layer": "ring",
@@ -9606,7 +9606,7 @@
     "id": "m.lesser-sanctuary",
     "name": "Lesser Sanctuary",
     "imagePath": "/images/item/magics/lesser_sanctuary.png",
-    "description": "\"Blessings upon the earth, the waters and the skies, for all are bathed in the warm, morning light of Dhoesis. May his protections extend to you and yours alike.\"\n-Prayer of Protection to the Morning Sun",
+    "description": "\"Blessings upon the earth, the waters and the skies, for all are bathed in the warm, morning light of Dhoesis. May His protections extend to you and yours alike.\"\n-Prayer of Protection to the Morning Sun",
     "effectName": "Lesser Sanctuary",
     "effects": "Lesser Sanctuary: 25% chance to proc [up-to-12]% Holy damage; 100% chance to reduce incoming damage to the Player by 16%",
     "element": "holy",
@@ -13378,7 +13378,7 @@
     "reqper": 5100,
     "reqlea": 0,
     "effectName": "Crude Copiers (Crutch)",
-    "effects": "Crude Copiers (Crutch): 20% chance to proc 2,400 Holy damage; +800 damage per Bartelby's Scribbles's set item worn; +2,000 damage vs Hard raids; +2% Crit Rate; +55% Crit Damage; +0.5% Evasion\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 9+: 20% chance to proc 250 Holy damage and change your base damage type to Holy",
+    "effects": "Crude Copiers (Crutch): 20% chance to proc 2,400 Holy damage; +800 damage per Bartelby's Scribbles's set item worn; +2,000 damage vs Hard raids; +2% Crit Rate; +55% Crit Damage; +0.5% Evasion\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 8+: 20% chance to proc 250 Holy damage and change your base damage type to Holy",
     "xOffset": 60,
     "yOffset": 185,
     "layer": "main-hand",
@@ -24219,7 +24219,7 @@
     "reqper": 5100,
     "reqlea": 0,
     "effectName": "Crude Copiers (Primary Quill)",
-    "effects": "Crude Copiers (Primary Quill): 20% chance to proc 2,400 Holy damage; +800 damage per Bartelby's Scribbles's set item worn; +2,000 damage vs Hard raids; +2% Crit Rate; +25% Crit Damage; +2% Evasion\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 9+: 20% chance to proc 250 Holy damage and change your base damage type to Holy",
+    "effects": "Crude Copiers (Primary Quill): 20% chance to proc 2,400 Holy damage; +800 damage per Bartelby's Scribbles's set item worn; +2,000 damage vs Hard raids; +2% Crit Rate; +25% Crit Damage; +2% Evasion\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 8+: 20% chance to proc 250 Holy damage and change your base damage type to Holy",
     "xOffset": 60,
     "yOffset": 185,
     "layer": "main-hand",
@@ -24861,6 +24861,40 @@
     "preReqs": [],
     "searchTypes": [],
     "raidItem": false,
+    "unique": false
+  },
+  "a.ostarian-selkie": {
+    "id": "a.ostarian-selkie",
+    "name": "Ostarian Selkie",
+    "isUnique": false,
+    "acquireOnce": false,
+    "description": "Bearing a strange kind of beauty, you can't help but wince as you gaze upon this seemingly-misshapen being.",
+    "type": "troop",
+    "race": "fae",
+    "role": "healer",
+    "trait": "constitution",
+    "healCost": 24,
+    "healTimer": 15,
+    "att": 11,
+    "def": 5,
+    "health": 0,
+    "reserve": 15,
+    "dailyHealAmount": 0,
+    "healthDef": "small",
+    "imagePath": "/images/army/troops/ostarian_selkie.png",
+    "effects": "Adds +2 Attack to all Healer Troops and Healer Commanders in the active Formation",
+    "effectName": "",
+    "maxFormationSlots": false,
+    "raidAbilityGroup": "",
+    "preReqs": [
+      {
+        "name": "tech",
+        "type": "z.medical-management",
+        "val": "3",
+        "val2": "",
+        "errorMsg": ""
+      }
+    ],
     "unique": false
   },
   "c.cork-stopper": {
@@ -27636,6 +27670,40 @@
     "imagePath": "/images/item/points/stat-point.png",
     "acquireOnce": false,
     "unique": false
+  },
+  "a.aric-duskbane": {
+    "id": "a.aric-duskbane",
+    "name": "Aric Duskbane",
+    "isUnique": true,
+    "acquireOnce": false,
+    "description": "With limited recollection of his origin, and even less of his return to life, Aric is clearly built to lead from the front lines, though he has little to say on the subject.",
+    "type": "commander",
+    "race": "undead",
+    "role": "tank",
+    "trait": "leadership",
+    "healCost": 4,
+    "healTimer": 42,
+    "att": 80,
+    "def": 4,
+    "health": 240,
+    "reserve": 0,
+    "dailyHealAmount": 80,
+    "healthDef": "herculean",
+    "imagePath": "/images/army/commanders/aric_duskbane.png",
+    "effects": "Risen Again: 25% chance to proc 2,000 Physical damage; 5% chance to proc 14,000 Dark damage; Adds +10 Attack and +1 Defence to each Undead Troop in the Formation; Adds +5 Attack and +0.5 Defence to each Undead Commander in the Formation; Restores 80 Health daily",
+    "effectName": "Risen Again",
+    "maxFormationSlots": false,
+    "raidAbilityGroup": "",
+    "preReqs": [
+      {
+        "name": "tech",
+        "type": "z.brawns-commander",
+        "val": "4",
+        "val2": "",
+        "errorMsg": ""
+      }
+    ],
+    "unique": true
   },
   "e.psyguard-bulwark-hammer": {
     "id": "e.psyguard-bulwark-hammer",
@@ -39147,7 +39215,7 @@
     "reqper": 5000,
     "reqlea": 4800,
     "effectName": "Crude Copiers (Shoes)",
-    "effects": "Crude Copiers (Shoes): 15% chance to proc 850 Holy damage; +450 damage per Bartelby's Scribbles's set item worn; +800 damage vs Hard raids; +1,000 Magic; +200 more Magic per Bartelby's Scribbles Shoes owned (max 5)\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 9+: 20% chance to proc 250 Holy damage and change your base damage type to Holy\nLight Armor: +0.2% Evasion",
+    "effects": "Crude Copiers (Shoes): 15% chance to proc 850 Holy damage; +450 damage per Bartelby's Scribbles's set item worn; +800 damage vs Hard raids; +1,000 Magic; +200 more Magic per Bartelby's Scribbles Shoes owned (max 5)\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 8+: 20% chance to proc 250 Holy damage and change your base damage type to Holy\nLight Armor: +0.2% Evasion",
     "xOffset": 60,
     "yOffset": 185,
     "layer": "boots",
@@ -39913,7 +39981,7 @@
     "reqper": 0,
     "reqlea": 5200,
     "effectName": "Crude Copiers (Donkey)",
-    "effects": "Crude Copiers (Donkey): 4% chance to proc 2,500 Physical damage; +2,500 damage per Bartelby's Scribbles's set item worn; +5,000 damage vs Hard raids; +2% Crit Rate; +25% Crit Damage; +2% Evasion\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 9+: 20% chance to proc 250 Holy damage and change your base damage type to Holy",
+    "effects": "Crude Copiers (Donkey): 4% chance to proc 2,500 Physical damage; +2,500 damage per Bartelby's Scribbles's set item worn; +5,000 damage vs Hard raids; +2% Crit Rate; +25% Crit Damage; +2% Evasion\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 8+: 20% chance to proc 250 Holy damage and change your base damage type to Holy",
     "xOffset": 60,
     "yOffset": 185,
     "layer": "mount",
@@ -48897,6 +48965,40 @@
     "preReqs": [],
     "unique": false
   },
+  "a.mautra": {
+    "id": "a.mautra",
+    "name": "Mautra",
+    "isUnique": true,
+    "acquireOnce": false,
+    "description": "Hailing from deep in the Khenmond Mountains, Mautra's fascination with death may stem from their frequent loss of friends and family following attacks on their tribe. It's easier to replace a fallen friend than to find new ones, it seems.",
+    "type": "commander",
+    "race": "naga",
+    "role": "caster",
+    "trait": "intellect",
+    "healCost": 116,
+    "healTimer": 5,
+    "att": 85,
+    "def": 3,
+    "health": 75,
+    "reserve": 0,
+    "dailyHealAmount": 0,
+    "healthDef": "average",
+    "imagePath": "/images/army/commanders/mautra.png",
+    "effects": "Arise Once More: 7% chance to proc 17,000 Dark damage; Adds +15 Attack to each Undead Troop in the Formation; Adds +25 Attack to each Undead Commander in the Formation",
+    "effectName": "Arise Once More",
+    "maxFormationSlots": false,
+    "raidAbilityGroup": "",
+    "preReqs": [
+      {
+        "name": "tech",
+        "type": "z.scholarly-advice",
+        "val": "4",
+        "val2": "",
+        "errorMsg": ""
+      }
+    ],
+    "unique": true
+  },
   "e.mortiday-charro": {
     "id": "e.mortiday-charro",
     "name": "Mortiday Charro",
@@ -53136,7 +53238,7 @@
     "reqper": 5000,
     "reqlea": 4800,
     "effectName": "Crude Copiers (Cowl)",
-    "effects": "Crude Copiers (Cowl): 15% chance to proc 850 Holy damage; +450 damage per Bartelby's Scribbles's set item worn; +800 damage vs Hard raids; +1,000 Magic; +200 more Magic per Bartelby's Scribbles Cowl owned (max 5)\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 9+: 20% chance to proc 250 Holy damage and change your base damage type to Holy\nLight Armor: +0.2% Evasion",
+    "effects": "Crude Copiers (Cowl): 15% chance to proc 850 Holy damage; +450 damage per Bartelby's Scribbles's set item worn; +800 damage vs Hard raids; +1,000 Magic; +200 more Magic per Bartelby's Scribbles Cowl owned (max 5)\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 8+: 20% chance to proc 250 Holy damage and change your base damage type to Holy\nLight Armor: +0.2% Evasion",
     "xOffset": 60,
     "yOffset": 185,
     "layer": "helm",
@@ -64069,6 +64171,15 @@
       }
     }
   },
+  "c.takhi-wawetseka-boost-ii": {
+    "id": "c.takhi-wawetseka-boost-ii",
+    "name": "Takhi Wawetseka Boost II",
+    "description": "A soulless voice requires form, and what better way that the building blocks of blood, itself, to seek such form? Passively boosts Takhi Wawetseka's Attack by +10 and Defence by +0.5 (Max 1).",
+    "imagePath": "/images/item/craftables/takhi_wawetseka_boost_ii.png",
+    "acquireOnce": false,
+    "passiveBoost": true,
+    "unique": false
+  },
   "e.chaosoldiers-castoff-flesh": {
     "id": "e.chaosoldiers-castoff-flesh",
     "name": "Chaosoldier's Castoff Flesh",
@@ -70558,7 +70669,7 @@
     "reqper": 5000,
     "reqlea": 4800,
     "effectName": "Crude Copiers (Shirt)",
-    "effects": "Crude Copiers (Shirt): 15% chance to proc 850 Holy damage; +450 damage per Bartelby's Scribbles's set item worn; +800 damage vs Hard raids; +1,000 Magic; +200 more Magic per Bartelby's Scribbles Shirt owned (max 5)\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 9+: 20% chance to proc 250 Holy damage and change your base damage type to Holy\nLight Armor: +0.2% Evasion",
+    "effects": "Crude Copiers (Shirt): 15% chance to proc 850 Holy damage; +450 damage per Bartelby's Scribbles's set item worn; +800 damage vs Hard raids; +1,000 Magic; +200 more Magic per Bartelby's Scribbles Shirt owned (max 5)\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 8+: 20% chance to proc 250 Holy damage and change your base damage type to Holy\nLight Armor: +0.2% Evasion",
     "xOffset": 60,
     "yOffset": 185,
     "layer": "chest",
@@ -121044,6 +121155,40 @@
       }
     }
   },
+  "a.frostling-pixie": {
+    "id": "a.frostling-pixie",
+    "name": "Frostling Pixie",
+    "isUnique": false,
+    "acquireOnce": false,
+    "description": "Where many pixies prefer to dance in warm, wooded areas, these pixies equally enjoy the snow and ice as much as the forests.",
+    "type": "troop",
+    "race": "fae",
+    "role": "support",
+    "trait": "perception",
+    "healCost": 34,
+    "healTimer": 12,
+    "att": 13,
+    "def": 4,
+    "health": 0,
+    "reserve": 20,
+    "dailyHealAmount": 0,
+    "healthDef": "average",
+    "imagePath": "/images/army/troops/frostling_pixie.png",
+    "effects": "Adds +2 Attack to all Support Troops and Support Commanders in the active Formation",
+    "effectName": "",
+    "maxFormationSlots": false,
+    "raidAbilityGroup": "",
+    "preReqs": [
+      {
+        "name": "tech",
+        "type": "z.supportive-supervisor",
+        "val": "3",
+        "val2": "",
+        "errorMsg": ""
+      }
+    ],
+    "unique": false
+  },
   "c.violet-opal": {
     "id": "c.violet-opal",
     "name": "Violet Opal",
@@ -131095,6 +131240,40 @@
     "preReqs": [],
     "unique": false
   },
+  "a.veteran-wayguard-numees": {
+    "id": "a.veteran-wayguard-numees",
+    "name": "Veteran Wayguard Numees",
+    "isUnique": false,
+    "acquireOnce": false,
+    "description": "\"Those with proven records of protecting those in need are worth a dozen of the untested.\"\n-Kitchi Wayguard",
+    "type": "troop",
+    "race": "half-elf",
+    "role": "healer",
+    "trait": "perception",
+    "healCost": 16,
+    "healTimer": 9,
+    "att": 11,
+    "def": 6,
+    "health": 0,
+    "reserve": 20,
+    "dailyHealAmount": 0,
+    "healthDef": "average",
+    "imagePath": "/images/army/troops/veteran_wayguard_numees.png",
+    "effects": "Adds +3 Attack and +0.8 Defence to Kitchi Wayguard and Takhi Wawetseka in the active Formation",
+    "effectName": "",
+    "maxFormationSlots": false,
+    "raidAbilityGroup": "",
+    "preReqs": [
+      {
+        "name": "tech",
+        "type": "z.medical-management",
+        "val": "3",
+        "val2": "",
+        "errorMsg": ""
+      }
+    ],
+    "unique": false
+  },
   "m.demonic-deterrence": {
     "id": "m.demonic-deterrence",
     "name": "Demonic Deterrence",
@@ -140136,6 +140315,15 @@
         ]
       }
     }
+  },
+  "c.turnip-token": {
+    "id": "c.turnip-token",
+    "name": "Turnip Token",
+    "description": "A fancy, if diminutive, token for a task well-done. You marvel at the craftsmanship of the small piece, and expect that the marking on one side depicts something akin to diligence, or honour, or reliability or bravery. Imagine your surprise when Alanis informs you, in a fit of laughter, that it is an ancient symbol for 'turnip'...",
+    "imagePath": "/images/item/craftables/turnip_token.png",
+    "acquireOnce": false,
+    "passiveBoost": false,
+    "unique": false
   },
   "a.gnomish-jeweler": {
     "id": "a.gnomish-jeweler",
@@ -152387,7 +152575,7 @@
     "reqper": 5100,
     "reqlea": 0,
     "effectName": "Crude Copiers (Messenger)",
-    "effects": "Crude Copiers (Messenger): 20% chance to proc 2,400 Holy damage; +800 damage per Bartelby's Scribbles's set item worn; +2,000 damage vs Hard raids; +3.5% Crit Rate; +25% Crit Damage; +0.5% Evasion\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 9+: 20% chance to proc 250 Holy damage and change your base damage type to Holy",
+    "effects": "Crude Copiers (Messenger): 20% chance to proc 2,400 Holy damage; +800 damage per Bartelby's Scribbles's set item worn; +2,000 damage vs Hard raids; +3.5% Crit Rate; +25% Crit Damage; +0.5% Evasion\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 8+: 20% chance to proc 250 Holy damage and change your base damage type to Holy",
     "xOffset": 60,
     "yOffset": 185,
     "layer": "main-hand",
@@ -154646,6 +154834,49 @@
     "name": "Violet Irus' Fibula",
     "description": "A colourful brooch, showing reverence and homage to the God of the Moon, whom the Thiadorans believe protects them while they sleep, loves them while they wake, and has an unmitigated disdain for all things demonic.",
     "imagePath": "/images/item/craftables/violet_irus_fibula.png",
+    "acquireOnce": false,
+    "passiveBoost": false,
+    "unique": false
+  },
+  "a.veteran-numees-ranger": {
+    "id": "a.veteran-numees-ranger",
+    "name": "Veteran Numees Ranger",
+    "isUnique": false,
+    "acquireOnce": false,
+    "description": "\"Despite our best efforts to uncover every secret the land has, it seems the Mother is always waiting to unveil some new ones.\"\n-Kitchi Wayguard",
+    "type": "troop",
+    "race": "naga",
+    "role": "ranged",
+    "trait": "perception",
+    "healCost": 76,
+    "healTimer": 5,
+    "att": 18,
+    "def": 4,
+    "health": 0,
+    "reserve": 40,
+    "dailyHealAmount": 0,
+    "healthDef": "large",
+    "imagePath": "/images/army/troops/veteran_numees_ranger.png",
+    "effects": "Adds +7 Attack to Kitchi Wayguard and Takhi Wawetseka in the active Formation",
+    "effectName": "",
+    "maxFormationSlots": false,
+    "raidAbilityGroup": "",
+    "preReqs": [
+      {
+        "name": "tech",
+        "type": "z.distance-employer",
+        "val": "3",
+        "val2": "",
+        "errorMsg": ""
+      }
+    ],
+    "unique": false
+  },
+  "c.varcolac-leftovers": {
+    "id": "c.varcolac-leftovers",
+    "name": "Varcolac Leftovers",
+    "description": "The demonic hounds accompanying the beast left little behind, but whatever was too tough for them must be made of something solid, or was at least too good for their tastes.",
+    "imagePath": "/images/item/craftables/varcolac_leftovers.png",
     "acquireOnce": false,
     "passiveBoost": false,
     "unique": false
@@ -158080,6 +158311,40 @@
     "searchTypes": [],
     "raidItem": false,
     "unique": false
+  },
+  "a.peisnoe": {
+    "id": "a.peisnoe",
+    "name": "Peisnoe",
+    "isUnique": true,
+    "acquireOnce": false,
+    "description": "As soon as you hear Peisnoe speak you find yourself unable to think clearly, and it takes a sharp smack upside your head from Alanis, coupled with stern words from her for the fae, to bring you to your senses. You cannot understand how Alanis seemed unaffected, as you look over at Arendyl and Yathane and realize that they were both equally influenced by the melodious tones.",
+    "type": "commander",
+    "race": "fae",
+    "role": "support",
+    "trait": "perception",
+    "healCost": 68,
+    "healTimer": 14,
+    "att": 60,
+    "def": 2,
+    "health": 50,
+    "reserve": 0,
+    "dailyHealAmount": 0,
+    "healthDef": "average",
+    "imagePath": "/images/army/commanders/peisnoe.png",
+    "effects": "Misleading Melody: 20% chance to proc 4,500 Magic damage; 25% chance to reduce incoming damage to your Armies by 30%",
+    "effectName": "Misleading Melody",
+    "maxFormationSlots": false,
+    "raidAbilityGroup": "",
+    "preReqs": [
+      {
+        "name": "tech",
+        "type": "z.supportive-supervisor",
+        "val": "4",
+        "val2": "",
+        "errorMsg": ""
+      }
+    ],
+    "unique": true
   },
   "e.ooleviash-horsebow": {
     "id": "e.ooleviash-horsebow",
@@ -167436,6 +167701,15 @@
       "{\"name\":\"dailyRaidCap\",\"amount\":2,\"rate\":1,\"chance\":150}"
     ],
     "acquireOnce": false,
+    "unique": false
+  },
+  "c.memory-samara": {
+    "id": "c.memory-samara",
+    "name": "Memory Samara",
+    "description": "Watching the samara fall accompanies the good memories of those we have lost. Once the spinning stops, those memories are to be released back into the land, to nourish new ones.",
+    "imagePath": "/images/item/craftables/memory_samara.png",
+    "acquireOnce": false,
+    "passiveBoost": false,
     "unique": false
   },
   "c.yelte-bowstring": {
@@ -184546,6 +184820,15 @@
     "preReqs": [],
     "unique": false
   },
+  "c.kitchi-wayguard-boost-ii": {
+    "id": "c.kitchi-wayguard-boost-ii",
+    "name": "Kitchi Wayguard Boost II",
+    "description": "Facing the impossible is what one does every day, when accompanied with grief. Passively boosts Kitchi Wayguard's Attack by +20 (Max 1).",
+    "imagePath": "/images/item/craftables/kitchi_wayguard_boost_ii.png",
+    "acquireOnce": false,
+    "passiveBoost": true,
+    "unique": false
+  },
   "a.geo-fray-head-servant": {
     "id": "a.geo-fray-head-servant",
     "name": "Geo Fray, Head Servant",
@@ -187764,6 +188047,40 @@
       }
     }
   },
+  "a.duskbane-risen": {
+    "id": "a.duskbane-risen",
+    "name": "Duskbane Risen",
+    "isUnique": false,
+    "acquireOnce": false,
+    "description": "How these undead beings came to follow Aris is unclear, but their loyalty is certainly unwavering, so you'll make efforts to keep the larger fellow on your side.",
+    "type": "troop",
+    "race": "undead",
+    "role": "melee",
+    "trait": "strength",
+    "healCost": 2,
+    "healTimer": 46,
+    "att": 15,
+    "def": 3,
+    "health": 0,
+    "reserve": 40,
+    "dailyHealAmount": 8,
+    "healthDef": "large",
+    "imagePath": "/images/army/troops/duskbane_risen.png",
+    "effects": "Adds +2 Attack to all Melee Troops and Melee Commanders in the active Formation; Restores 8 Reserves daily",
+    "effectName": "",
+    "maxFormationSlots": false,
+    "raidAbilityGroup": "",
+    "preReqs": [
+      {
+        "name": "tech",
+        "type": "z.melee-mastermind",
+        "val": "3",
+        "val2": "",
+        "errorMsg": ""
+      }
+    ],
+    "unique": false
+  },
   "a.geos-faithful-servant": {
     "id": "a.geos-faithful-servant",
     "name": "Geo's Faithful Servant",
@@ -189060,14 +189377,14 @@
     "trait": "perception",
     "healCost": 8,
     "healTimer": 8,
-    "att": 65,
+    "att": 85,
     "def": 4,
     "health": 60,
     "reserve": 0,
     "dailyHealAmount": 0,
     "healthDef": "average",
     "imagePath": "/images/army/commanders/agronomo.png",
-    "effects": "Horticultural Hacker: Growth 6% chance to proc 300 Nature damage; Proc damage is doubled if your armies were damaged this attack",
+    "effects": "Horticultural Hacker: Growth 6% chance to proc 15,000 Nature damage; +15,000 damage if your Armies are damaged on the same turn.",
     "effectName": "Horticultural Hacker",
     "maxFormationSlots": false,
     "raidAbilityGroup": "",
@@ -208000,7 +208317,7 @@
     "reqper": 5000,
     "reqlea": 4800,
     "effectName": "Crude Copiers (Gloves)",
-    "effects": "Crude Copiers (Gloves): 15% chance to proc 850 Holy damage; +450 damage per Bartelby's Scribbles's set item worn; +800 damage vs Hard raids; +1,000 Magic; +200 more Magic per Bartelby's Scribbles Gloves owned (max 5)\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 9+: 20% chance to proc 250 Holy damage and change your base damage type to Holy\nLight Armor: +0.2% Evasion",
+    "effects": "Crude Copiers (Gloves): 15% chance to proc 850 Holy damage; +450 damage per Bartelby's Scribbles's set item worn; +800 damage vs Hard raids; +1,000 Magic; +200 more Magic per Bartelby's Scribbles Gloves owned (max 5)\nSanctified\nSet Bonus (Bartelby's Scribbles Set) for wearing the stated number of equipment pieces from this set:\n 5+: +1.5% Crit Rate and +15% Crit Damage\n 6+: +2,500 Magic and +4 Tiers of 'Elemental Expertise - Holy'\n 7+: +15% Dark Resistance\n 8+: 20% chance to proc 250 Holy damage and change your base damage type to Holy\nLight Armor: +0.2% Evasion",
     "xOffset": 60,
     "yOffset": 185,
     "layer": "gloves",

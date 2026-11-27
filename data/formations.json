@@ -1004,6 +1004,515 @@
             "amount": 40
         }
     },
+    "f.duskbanes-command-i": {
+        "id": "f.duskbanes-command-i",
+        "name": "Duskbane's Command I",
+        "cmdrSlots": [
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.mautra"
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "support",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.aric-duskbane"
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "leadership",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 3,
+                "def": 2,
+                "race": "any",
+                "role": "melee",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 3,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 3,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            }
+        ],
+        "troopSlots": [
+            {
+                "index": 0,
+                "slots": 3,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.duskbane-risen"
+            },
+            {
+                "index": 0,
+                "slots": 3,
+                "def": 4,
+                "race": "undead",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "support",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 2,
+                "race": "any",
+                "role": "melee",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            }
+        ],
+        "expandedTroopSlots": [
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.duskbane-risen"
+            },
+            {
+                "index": 1,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.duskbane-risen"
+            },
+            {
+                "index": 2,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.duskbane-risen"
+            },
+            {
+                "index": 3,
+                "slots": 1,
+                "def": 4,
+                "race": "undead",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 4,
+                "slots": 1,
+                "def": 4,
+                "race": "undead",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 5,
+                "slots": 1,
+                "def": 4,
+                "race": "undead",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 6,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 7,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 8,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 9,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 10,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "support",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 11,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "support",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 12,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 13,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 14,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "melee",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 15,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "melee",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 16,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 17,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            }
+        ],
+        "expandedCmdrSlots": [
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.mautra"
+            },
+            {
+                "index": 1,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 2,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 3,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "support",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 4,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.aric-duskbane"
+            },
+            {
+                "index": 5,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "leadership",
+                "unitID": ""
+            },
+            {
+                "index": 6,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "leadership",
+                "unitID": ""
+            },
+            {
+                "index": 7,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 8,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 9,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "melee",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 10,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "melee",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 11,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "melee",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 12,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 13,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 14,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 15,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 16,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 17,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            }
+        ],
+        "protect": 2,
+        "unitComposition": "Commanders: 3-Mel, 3-Tan, Cas, Hea, Sup, 2-Per, 2-Lea, 3-Any, 2-*Sp\nTroops: 2-Mel, 2-Tan, 2-Ran, 2-Cas, 2-Sup, 3-Und, 2-Any, 3-*Sp",
+        "bonus": 105,
+        "effectName": "Order of the Dead",
+        "effects": "Order of the Dead: 12% chance to proc 8,000 Dark damage; +8,000 damage per Undead Army Unit in the Formation",
+        "imagePath": "/images/army/formations/practiceyard.png",
+        "description": "Regimented battle lines, unerring movements in the fray of combat, and not a word of complaint. Maybe you should take a page out of Aric's book?",
+        "bonusSpecial": {
+            "vsType": "",
+            "amount": 0
+        }
+    },
     "f.build-a-battalion-i": {
         "id": "f.build-a-battalion-i",
         "name": "Build-a-Battalion I",
@@ -43425,6 +43934,515 @@
             "amount": 0
         }
     },
+    "f.soulful-sirens-i": {
+        "id": "f.soulful-sirens-i",
+        "name": "Soulful Sirens I",
+        "cmdrSlots": [
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.peisnoe"
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 4,
+                "race": "fae",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "support",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 2,
+                "race": "any",
+                "role": "melee",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            }
+        ],
+        "troopSlots": [
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.ostarian-selkie"
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.frostling-pixie"
+            },
+            {
+                "index": 0,
+                "slots": 3,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "intellect",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 3,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 3,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "leadership",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "agility",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "strength",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "constitution",
+                "unitID": ""
+            }
+        ],
+        "expandedTroopSlots": [
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.ostarian-selkie"
+            },
+            {
+                "index": 1,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.ostarian-selkie"
+            },
+            {
+                "index": 2,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.frostling-pixie"
+            },
+            {
+                "index": 3,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.frostling-pixie"
+            },
+            {
+                "index": 4,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "intellect",
+                "unitID": ""
+            },
+            {
+                "index": 5,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "intellect",
+                "unitID": ""
+            },
+            {
+                "index": 6,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "intellect",
+                "unitID": ""
+            },
+            {
+                "index": 7,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 8,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 9,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 10,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "leadership",
+                "unitID": ""
+            },
+            {
+                "index": 11,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "leadership",
+                "unitID": ""
+            },
+            {
+                "index": 12,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "leadership",
+                "unitID": ""
+            },
+            {
+                "index": 13,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "agility",
+                "unitID": ""
+            },
+            {
+                "index": 14,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "agility",
+                "unitID": ""
+            },
+            {
+                "index": 15,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "strength",
+                "unitID": ""
+            },
+            {
+                "index": 16,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "strength",
+                "unitID": ""
+            },
+            {
+                "index": 17,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "constitution",
+                "unitID": ""
+            },
+            {
+                "index": 18,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "constitution",
+                "unitID": ""
+            }
+        ],
+        "expandedCmdrSlots": [
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.peisnoe"
+            },
+            {
+                "index": 1,
+                "slots": 1,
+                "def": 4,
+                "race": "fae",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 2,
+                "slots": 1,
+                "def": 4,
+                "race": "fae",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 3,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "support",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 4,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 5,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 6,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 7,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 8,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 9,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 10,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 11,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 12,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "melee",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 13,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "melee",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 14,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 15,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 16,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            }
+        ],
+        "protect": 3.5,
+        "unitComposition": "Commanders: 2-Mel, 2-Tan, 2-Ran, 2-Cas, 2-Hea, Sup, 2-Fae, 3-Any, *Sp\nTroops: 2-Str, 2-Con, 2-Agi, 3-Int, 3-Per, 3-Lea, 4-*Sp",
+        "bonus": 65,
+        "effectName": "Sorrowful Songs of Sadness",
+        "effects": "Sorrowful Songs of Sadness: 24% chance to proc 4,000 Psychic damage; +4,000 damage per Fae Army Unit in the Formation",
+        "imagePath": "/images/army/formations/practiceyard.png",
+        "description": "The mournful wails of those who miss their homes, their families, and the comrades they have lost, you can barely keep from joining in with the wordless melodies.",
+        "bonusSpecial": {
+            "vsType": "",
+            "amount": 0
+        }
+    },
     "f.kerstavond-generosity": {
         "id": "f.kerstavond-generosity",
         "name": "Kerstavond Generosity",
@@ -46510,6 +47528,497 @@
         "bonusSpecial": {
             "vsType": "Undead",
             "amount": 70
+        }
+    },
+    "f.awasinin-wiikwan-iv": {
+        "id": "f.awasinin-wiikwan-iv",
+        "name": "Awasinin Wiikwan IV",
+        "cmdrSlots": [
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.kitchi-wayguard"
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 3,
+                "race": "undead",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "leadership",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 3,
+                "def": 1,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            }
+        ],
+        "troopSlots": [
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 2,
+                "race": "any",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 4,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 3,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 1,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 3,
+                "def": 1,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            }
+        ],
+        "expandedTroopSlots": [
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 1,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 2,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 3,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 4,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 5,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 6,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 7,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 8,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 9,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 10,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 11,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 12,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 13,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 14,
+                "slots": 1,
+                "def": 1,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 15,
+                "slots": 1,
+                "def": 1,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 16,
+                "slots": 1,
+                "def": 1,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 17,
+                "slots": 1,
+                "def": 1,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 18,
+                "slots": 1,
+                "def": 1,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            }
+        ],
+        "expandedCmdrSlots": [
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.kitchi-wayguard"
+            },
+            {
+                "index": 1,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 2,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 3,
+                "slots": 1,
+                "def": 3,
+                "race": "undead",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 4,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 5,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "leadership",
+                "unitID": ""
+            },
+            {
+                "index": 6,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 7,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 8,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 9,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 10,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 11,
+                "slots": 1,
+                "def": 1,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 12,
+                "slots": 1,
+                "def": 1,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 13,
+                "slots": 1,
+                "def": 1,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            }
+        ],
+        "protect": 2.5,
+        "unitComposition": "Commanders: Ran, Cas, Hea, Per, Lea, 7-Any, Und+Ran, *Sp\nTroops: 2-Ran, 2-Hea, 8-Per, 7-Any",
+        "bonus": 85,
+        "effectName": "Path of Healing",
+        "effects": "Path of Healing: 4% chance to proc 20,000 Magic damage and reduce damage to Armies by 50%; +40,000 damage vs Undead Raids; +85% Formation Special vs Undead raids",
+        "imagePath": "/images/army/formations/world_raid1.png",
+        "description": "\"Only by taking in the grief, accepting the loss, and forgiving the transgression can one truly start to heal.\"\n-Kitchi Wayguard",
+        "bonusSpecial": {
+            "vsType": "Undead",
+            "amount": 85
         }
     },
     "f.gravewatcher-ii": {
@@ -67590,6 +69099,497 @@
         "bonusSpecial": {
             "vsType": "",
             "amount": 0
+        }
+    },
+    "f.fanciful-faeries-i": {
+        "id": "f.fanciful-faeries-i",
+        "name": "Fanciful Faeries I",
+        "cmdrSlots": [
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 4,
+                "race": "fae",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "leadership",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "support",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 2,
+                "race": "any",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 2,
+                "race": "any",
+                "role": "melee",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            }
+        ],
+        "troopSlots": [
+            {
+                "index": 0,
+                "slots": 3,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.ostarian-selkie"
+            },
+            {
+                "index": 0,
+                "slots": 3,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.frostling-pixie"
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "fae",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 3,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 4,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 0,
+                "slots": 2,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            }
+        ],
+        "expandedTroopSlots": [
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.ostarian-selkie"
+            },
+            {
+                "index": 1,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.ostarian-selkie"
+            },
+            {
+                "index": 2,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.ostarian-selkie"
+            },
+            {
+                "index": 3,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.frostling-pixie"
+            },
+            {
+                "index": 4,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.frostling-pixie"
+            },
+            {
+                "index": 5,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": "a.frostling-pixie"
+            },
+            {
+                "index": 6,
+                "slots": 1,
+                "def": 3,
+                "race": "fae",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 7,
+                "slots": 1,
+                "def": 3,
+                "race": "fae",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 8,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 9,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 10,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 11,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 12,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 13,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 14,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 15,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 16,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 17,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            }
+        ],
+        "expandedCmdrSlots": [
+            {
+                "index": 0,
+                "slots": 1,
+                "def": 4,
+                "race": "fae",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 1,
+                "slots": 1,
+                "def": 4,
+                "race": "fae",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 2,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "leadership",
+                "unitID": ""
+            },
+            {
+                "index": 3,
+                "slots": 1,
+                "def": 4,
+                "race": "any",
+                "role": "any",
+                "trait": "perception",
+                "unitID": ""
+            },
+            {
+                "index": 4,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "support",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 5,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "support",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 6,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 7,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "caster",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 8,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 9,
+                "slots": 1,
+                "def": 3,
+                "race": "any",
+                "role": "healer",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 10,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 11,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "ranged",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 12,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "melee",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 13,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "melee",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 14,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 15,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "tank",
+                "trait": "any",
+                "unitID": ""
+            },
+            {
+                "index": 16,
+                "slots": 1,
+                "def": 2,
+                "race": "any",
+                "role": "any",
+                "trait": "any",
+                "unitID": ""
+            }
+        ],
+        "protect": 2.5,
+        "unitComposition": "Commanders: 2-Mel, 2-Tan, 2-Ran, 2-Cas, 2-Hea, 2-Sup, Per, Lea, 2-Fae, Any\nTroops: 4-Tan, 2-Cas, 2-Hea, 2-Fae, 2-Any, 6-*Sp",
+        "bonus": 50,
+        "effectName": "Play, Dance and Flit",
+        "effects": "Play, Dance and Flit: 7% chance to proc 12,000 Magic damage; +12,000 damage vs Human raids; +50% Formation Special vs Human raids",
+        "imagePath": "/images/army/formations/practiceyard.png",
+        "description": "The fae are ever-prone to festivities and gaiety, despite their interpretation of the term being wildly different than what you were raised to understand.",
+        "bonusSpecial": {
+            "vsType": "Human",
+            "amount": 50
         }
     },
     "f.toxin-trappers": {
