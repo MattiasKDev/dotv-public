@@ -3895,6 +3895,20 @@
         "summonerLoot": "No",
         "hiddenLoot": "None",
         "lootExpansion": "No"
+      },
+      {
+        "name": "Hrysvalgur 2.0",
+        "damageType": "Ice",
+        "weaknesses": "Fire, Poison",
+        "resistances": "Dark, Lightning",
+        "topTier": "50,000,000",
+        "baseDmg": "1.9",
+        "formDmg": "2.2",
+        "bonusTiers": "DV8",
+        "onHitDrops": "KE3, KE7",
+        "summonerLoot": "No",
+        "hiddenLoot": "None",
+        "lootExpansion": "No"
       }
     ],
     "personal": [
