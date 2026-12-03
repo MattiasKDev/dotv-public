@@ -60,7 +60,7 @@ const PASSIVE_FORMATION_PROTECT_PATTERNS = [
   /Passively increases Formation Protection Value by\s+([+-]?\d[\d,]*(?:\.\d+)?)/ig,
 ];
 const SCORE_SCALE = 1000000;
-const MAX_EXACT_COMMANDER_SLOTS = 20;
+const MAX_EXACT_COMMANDER_SLOTS = 25;
 
 function emptyRoleTechLevels() {
   return ROLE_TECH_ORDER.reduce((levels, role) => {
