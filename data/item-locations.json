@@ -956,10 +956,11 @@
   "m.duskfall": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark"
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark"
   },
   "e.copperhead-ring": {
     "obtainable": true,
@@ -1000,7 +1001,7 @@
       "limited raids",
       "limited-time"
     ],
-    "locationText": "From Yellow-Green Repentant Dusk Chest, crafted from 10 Grey Repenting Dusk Token - Hrysvalgur, Easy.\nFrom Yellow-Green Repentant Dusk Chest, which is purchased from the market (limited-time / repentant-dusk) for 10 Void Crystals (Requires: Z1 Segment 1 on Easy)."
+    "locationText": "From Yellow-Green Repentant Dusk Chest, crafted from 10 Grey Repenting Dusk Token - crafted from 1 Grey Strident Dusk Token (Hrysvalgur, Easy).\nFrom Yellow-Green Repentant Dusk Chest, which is purchased from the market (limited-time / repentant-dusk) for 10 Void Crystals (Requires: Z1 Segment 1 on Easy)."
   },
   "e.bartelbys-decoder": {
     "obtainable": true,
@@ -1026,7 +1027,7 @@
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from 10 Grey Repenting Dusk Token - Hrysvalgur, Easy.\nDropped from Jolly Gelatin on legendary difficulty.\nPurchased from the market (limited-time / repentant-dusk) for 10 Void Crystals (Requires: Z1 Segment 1 on Easy).\nPreviously available in the market (limited-time / repentant-dusk-set)."
+    "locationText": "Crafted from 10 Grey Repenting Dusk Token - crafted from 1 Grey Strident Dusk Token (Hrysvalgur, Easy).\nDropped from Jolly Gelatin on legendary difficulty.\nPurchased from the market (limited-time / repentant-dusk) for 10 Void Crystals (Requires: Z1 Segment 1 on Easy).\nPreviously available in the market (limited-time / repentant-dusk-set)."
   },
   "e.ranging-scouts-longbow": {
     "obtainable": true,
@@ -1171,6 +1172,14 @@
     "obtainable": false,
     "tags": [],
     "locationText": ""
+  },
+  "e.strident-dusk-stormcloud": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Red Strident Dusk Mark\n- 1 Yellow Strident Dusk Mark\n- 1 Blue Strident Dusk Mark\n- 1 Indigo Strident Dusk Mark\n\nPreviously available in the market (limited-time / strident-dusk-set)."
   },
   "e.baron-aureus-fowl": {
     "obtainable": true,
@@ -1448,10 +1457,11 @@
   "a.sir-tybalt-of-the-heroic-dusk": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark"
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark"
   },
   "a.luminarara": {
     "obtainable": true,
@@ -1703,7 +1713,7 @@
       "container",
       "limited raids"
     ],
-    "locationText": "From Stor Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nFrom Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nDropped from Frigidara on legendary difficulty."
+    "locationText": "From Stor Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nFrom Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nDropped from Frigidara on legendary difficulty.\nDropped from Hrysvalgur on easy difficulty."
   },
   "e.scolfields-ruby": {
     "obtainable": true,
@@ -1969,6 +1979,14 @@
     ],
     "locationText": "Crafted from:\n- 1 Blade of Mestari - crafted from 1 Fractured Sword Hilt (Jagar the Red, Legendary), 1 Fractured Sword Guard (Jagar the Red, Z3 Segment 4, Legendary), 1 Fractured Sword Blade (Jagar the Red, Legendary), and 1 Fractured Sword Emblem (Jagar the Red, Legendary)\n- 1 Red Dragonslayer Gem - Frigidara, Legendary"
   },
+  "e.strident-dusk-cuisses": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Orange Strident Dusk Mark\n- 1 Green Strident Dusk Mark\n- 1 Blue Strident Dusk Mark\n\nPreviously available in the market (limited-time / strident-dusk-set)."
+  },
   "e.torn-snakeskin-breeches": {
     "obtainable": true,
     "tags": [
@@ -2060,10 +2078,11 @@
   "a.titanslayer-tosser": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n\nCrafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark"
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n\nCrafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark"
   },
   "ba.runesmith-banner": {
     "obtainable": false,
@@ -2489,10 +2508,11 @@
   "e.reverent-titanslayer-hafted-club": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
   },
   "e.mestari-dragonslayer-orange": {
     "obtainable": true,
@@ -2640,9 +2660,10 @@
     "tags": [
       "container",
       "limited raids",
-      "limited-time"
+      "limited-time",
+      "recipe"
     ],
-    "locationText": "From Yellow-Green Heroic Dusk Chest, crafted from 10 Grey Repenting Dusk Token - Hrysvalgur, Easy.\nFrom Yellow-Green Heroic Dusk Chest, which was previously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "From Yellow-Green Heroic Dusk Chest, crafted from 10 Grey Repenting Dusk Token - Hrysvalgur, Easy.\nFrom Yellow-Green Heroic Dusk Chest, which was previously available in the market (limited-time / heroic-dusk-set).\nCrafted from 10 Grey Strident Dusk Token - Hrysvalgur, Easy."
   },
   "a.marley": {
     "obtainable": true,
@@ -2954,10 +2975,11 @@
   "e.heroic-dusk-helm": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
   },
   "c.red-repelling-rod": {
     "obtainable": true,
@@ -3300,9 +3322,10 @@
     "tags": [
       "container",
       "limited raids",
-      "limited-time"
+      "limited-time",
+      "recipe"
     ],
-    "locationText": "From Red-Orange Heroic Dusk Chest, crafted from 5 Grey Repenting Dusk Token - Hrysvalgur, Easy.\nFrom Red-Orange Heroic Dusk Chest, which was previously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "From Red-Orange Heroic Dusk Chest, crafted from 5 Grey Repenting Dusk Token - crafted from 1 Grey Strident Dusk Token (Hrysvalgur, Easy).\nFrom Red-Orange Heroic Dusk Chest, which was previously available in the market (limited-time / heroic-dusk-set).\nCrafted from 5 Grey Strident Dusk Token - Hrysvalgur, Easy."
   },
   "e.waveblessed-net": {
     "obtainable": true,
@@ -3640,10 +3663,11 @@
   "e.heroic-dusk-wand": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
   },
   "ba.esteemed-major-banner": {
     "obtainable": false,
@@ -4374,10 +4398,11 @@
   "a.heroic-dusk-striker": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nCrafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nCrafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark"
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark\n\nCrafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nCrafted from:\n- 1 Red Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)"
   },
   "e.picaroons-cutlass": {
     "obtainable": true,
@@ -4604,6 +4629,14 @@
       "limited-time"
     ],
     "locationText": "Purchased from the market (limited-time / chaunaths-warpriests-set) for 20 Void Crystals (Requires: Z1 Segment 1 on Easy)."
+  },
+  "e.strident-dusk-conductor": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Red Strident Dusk Mark\n- 1 Orange Strident Dusk Mark\n- 1 Blue Strident Dusk Mark\n- 1 Indigo Strident Dusk Mark\n\nPreviously available in the market (limited-time / strident-dusk-set)."
   },
   "ba.zealot-banner": {
     "obtainable": false,
@@ -6771,6 +6804,14 @@
     ],
     "locationText": "Dropped from Sentry Ghoul on hard difficulty."
   },
+  "e.strident-dusk-fork": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Orange Strident Dusk Mark\n- 1 Yellow Strident Dusk Mark\n- 1 Blue Strident Dusk Mark\n- 1 Indigo Strident Dusk Mark\n\nPreviously available in the market (limited-time / strident-dusk-set)."
+  },
   "c.void-voucher": {
     "obtainable": true,
     "tags": [
@@ -7249,9 +7290,10 @@
     "tags": [
       "container",
       "limited raids",
-      "limited-time"
+      "limited-time",
+      "recipe"
     ],
-    "locationText": "From Yellow-Green Heroic Dusk Chest, crafted from 10 Grey Repenting Dusk Token - Hrysvalgur, Easy.\nFrom Yellow-Green Heroic Dusk Chest, which was previously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "From Yellow-Green Heroic Dusk Chest, crafted from 10 Grey Repenting Dusk Token - Hrysvalgur, Easy.\nFrom Yellow-Green Heroic Dusk Chest, which was previously available in the market (limited-time / heroic-dusk-set).\nCrafted from 10 Grey Strident Dusk Token - Hrysvalgur, Easy."
   },
   "u.large-potion-of-tenacity": {
     "obtainable": false,
@@ -7389,10 +7431,11 @@
   "e.reverent-titanslayer-hippogryph": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
   },
   "e.reodai-chest": {
     "obtainable": true,
@@ -7577,6 +7620,14 @@
     ],
     "locationText": "Dropped from Naga Risaldar on legendary difficulty."
   },
+  "m.forking-fulmination": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Red Strident Dusk Mark\n- 1 Orange Strident Dusk Mark\n- 1 Yellow Strident Dusk Mark\n- 1 Blue Strident Dusk Mark\n- 1 Indigo Strident Dusk Mark"
+  },
   "e.psyguard-bulwark-gauntlets": {
     "obtainable": true,
     "tags": [
@@ -7614,6 +7665,14 @@
       "limited raids"
     ],
     "locationText": "From Cruel Devil's Sack, crafted from 3 each of Red/Blue/Violet Devil's Artifact - Skliros, Legendary.\n\nFrom Cruel Devil's Loot, crafted from:\n- 10 each of Red/Blue/Violet Devil's Horn - Skliros, Legendary\n- 8 each of Red/Blue/Violet Devil's Artifact - Skliros, Legendary\n- 1 Demon General's Tusk - Skliros, Legendary"
+  },
+  "a.strident-dusk-rusher": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Red Strident Dusk Mark\n- 1 Orange Strident Dusk Mark\n- 1 Yellow Strident Dusk Mark\n- 1 Green Strident Dusk Mark\n- 1 Blue Strident Dusk Mark\n- 1 Indigo Strident Dusk Mark\n\nCrafted from:\n- 1 Red Strident Dusk Mark\n- 1 Orange Strident Dusk Mark\n- 1 Yellow Strident Dusk Mark\n\nCrafted from:\n- 2 Red Strident Dusk Mark\n- 2 Orange Strident Dusk Mark\n- 2 Yellow Strident Dusk Mark\n- 2 Green Strident Dusk Mark\n- 2 Blue Strident Dusk Mark\n- 2 Indigo Strident Dusk Mark"
   },
   "ba.troubadour-banner": {
     "obtainable": false,
@@ -7758,6 +7817,15 @@
       "quest"
     ],
     "locationText": "Dropped from Xoggen in Z6 Segment 1 on Hard.\nDropped from Xarbruutu in Z5 Segment 5 on Hard."
+  },
+  "u.red-orange-strident-dusk-chest": {
+    "obtainable": true,
+    "tags": [
+      "limited raids",
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from 5 Grey Strident Dusk Token - Hrysvalgur, Easy.\nPurchased from the market (limited-time / strident-dusk) for 3 Void Crystals (Requires: Z1 Segment 1 on Easy)."
   },
   "e.onishaygu-seedling-boots": {
     "obtainable": true,
@@ -7977,7 +8045,7 @@
       "container",
       "limited raids"
     ],
-    "locationText": "From Stor Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nFrom Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nDropped from Frigidara on legendary difficulty."
+    "locationText": "From Stor Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nFrom Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nDropped from Frigidara on legendary difficulty.\nDropped from Hrysvalgur on easy difficulty."
   },
   "e.alchemical-artisan-whip": {
     "obtainable": true,
@@ -8361,10 +8429,11 @@
   "e.reverent-titanslayer-kylie": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
   },
   "e.lesser-ent-wood-boots": {
     "obtainable": true,
@@ -8517,6 +8586,14 @@
       "limited raids"
     ],
     "locationText": "Dropped from Witikho on legendary difficulty."
+  },
+  "e.strident-dusk-sabatons": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Orange Strident Dusk Mark\n- 1 Yellow Strident Dusk Mark\n- 1 Green Strident Dusk Mark\n- 1 Blue Strident Dusk Mark\n\nPreviously available in the market (limited-time / strident-dusk-set)."
   },
   "e.conquerors-vambraces": {
     "obtainable": true,
@@ -9198,10 +9275,11 @@
   "e.heroic-dusk-plate": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
   },
   "a.fallen-dwarf": {
     "obtainable": true,
@@ -9451,6 +9529,22 @@
       "quest"
     ],
     "locationText": "Dropped from Galeohog in Z2 Segment 3 on Legendary."
+  },
+  "c.grey-strident-dusk-token": {
+    "obtainable": true,
+    "tags": [
+      "limited raids"
+    ],
+    "locationText": "Dropped from Hrysvalgur on easy difficulty."
+  },
+  "c.green-strident-dusk-mark": {
+    "obtainable": true,
+    "tags": [
+      "container",
+      "limited raids",
+      "limited-time"
+    ],
+    "locationText": "From Yellow-Green Strident Dusk Chest, crafted from 10 Grey Strident Dusk Token - Hrysvalgur, Easy.\nFrom Yellow-Green Strident Dusk Chest, which is purchased from the market (limited-time / strident-dusk) for 10 Void Crystals (Requires: Z1 Segment 1 on Easy)."
   },
   "a.werecanid-zombie": {
     "obtainable": false,
@@ -9805,6 +9899,15 @@
     ],
     "locationText": "Crafted from:\n- 1 Bassinian Warder Coat - crafted from 1 Citizens' Faith, 1 Knight's Favour (Purchased from the Achievement Market (knight / direct-purchase) for 8000 Achievement Points (Requires: Z1 Segment 1 on Easy, Knight's Bounty)), and 1 Nobility's Gratitude (Purchased from the Achievement Market (knight / direct-purchase) for 8000 Achievement Points (Requires: Z1 Segment 1 on Easy, Knight's Bounty))\n- 1 Incendiary Cocoon Silk - Purchased from Guild Alchemist (Guild Alchemist VII) for 1000 Guild Coin\n- 1 Bassinian Emblem of Honor"
   },
+  "c.yellow-strident-dusk-mark": {
+    "obtainable": true,
+    "tags": [
+      "container",
+      "limited raids",
+      "limited-time"
+    ],
+    "locationText": "From Yellow-Green Strident Dusk Chest, crafted from 10 Grey Strident Dusk Token - Hrysvalgur, Easy.\nFrom Yellow-Green Strident Dusk Chest, which is purchased from the market (limited-time / strident-dusk) for 10 Void Crystals (Requires: Z1 Segment 1 on Easy)."
+  },
   "c.robust-brew-of-divinity": {
     "obtainable": false,
     "tags": [
@@ -9923,10 +10026,11 @@
   "e.reverent-titanslayer-breastplate": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
   },
   "c.nussegret-orebrew-boost-ii": {
     "obtainable": true,
@@ -10859,6 +10963,15 @@
     ],
     "locationText": "Crafted at Guild Alchemist Level XVI+ from:\n- 2 Psychic Resilience Potion - crafted at Guild Alchemist Level X+ from 2 Lesser Psychic Resilience Potion (Crafted at Guild Alchemist Level V+ from 2 Thinned Brew of Mysticism (Purchased from Guild Alchemist (Guild Alchemist II) for 300 Crowns) and 1 Potash Powder (Purchased from Guild Alchemist (Guild Alchemist V) for 500 Guild Coin)) and 1 Red Tincture (Purchased from Guild Alchemist (Guild Alchemist X) for 10000 Crowns)\n- 1 Philosopher's Stone - Purchased from Guild Alchemist (Guild Alchemist XVI) for 1500 Guild Coin"
   },
+  "u.yellow-green-strident-dusk-chest": {
+    "obtainable": true,
+    "tags": [
+      "limited raids",
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from 10 Grey Strident Dusk Token - Hrysvalgur, Easy.\nPurchased from the market (limited-time / strident-dusk) for 10 Void Crystals (Requires: Z1 Segment 1 on Easy)."
+  },
   "e.phermitic-battlegarb-gauntlets": {
     "obtainable": true,
     "tags": [
@@ -11280,7 +11393,7 @@
       "container",
       "limited raids"
     ],
-    "locationText": "From Stor Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nFrom Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nDropped from Frigidara on legendary difficulty."
+    "locationText": "From Stor Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nFrom Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nDropped from Frigidara on legendary difficulty.\nDropped from Hrysvalgur on easy difficulty."
   },
   "c.laurentian-cloak": {
     "obtainable": true,
@@ -11526,10 +11639,11 @@
   "e.reverent-titanslayer-gauntlets": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
+    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
   },
   "u.copper-third-eye-tonic": {
     "obtainable": true,
@@ -11623,6 +11737,14 @@
       "recipe"
     ],
     "locationText": "Crafted from:\n- 50 each of Yellow/Green Frigidara Defence Banner - Frigidara, Legendary\n- 27 Mounting Blades - Frigidara, Legendary\n- 27 Thick-bound Cloth - Frigidara, Legendary\n- 27 Leather Straps - Frigidara, Legendary\n- 27 Lightmail - Frigidara, Legendary"
+  },
+  "c.strident-dusk-hrysvalgur-hunter-boost": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 2 Red Strident Dusk Mark\n- 2 Orange Strident Dusk Mark\n- 2 Yellow Strident Dusk Mark\n- 2 Green Strident Dusk Mark\n- 2 Blue Strident Dusk Mark\n- 2 Indigo Strident Dusk Mark"
   },
   "u.devils-health-ooze": {
     "obtainable": true,
@@ -12585,6 +12707,14 @@
     ],
     "locationText": "Previously available in the market (limited-time / mastru provisions)."
   },
+  "e.strident-dusk-stormrider": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Red Strident Dusk Mark\n- 1 Orange Strident Dusk Mark\n- 1 Yellow Strident Dusk Mark\n- 1 Green Strident Dusk Mark\n- 1 Blue Strident Dusk Mark\n- 1 Indigo Strident Dusk Mark\n\nPreviously available in the market (limited-time / strident-dusk-set)."
+  },
   "e.capricious-conducer-wand": {
     "obtainable": true,
     "tags": [
@@ -12705,6 +12835,14 @@
     ],
     "locationText": "Dropped from Jagar the Red on legendary difficulty."
   },
+  "e.strident-dusk-chestplate": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Red Strident Dusk Mark\n- 1 Yellow Strident Dusk Mark\n- 1 Green Strident Dusk Mark\n- 1 Blue Strident Dusk Mark\n\nPreviously available in the market (limited-time / strident-dusk-set)."
+  },
   "u.transmuted-crit-potion": {
     "obtainable": true,
     "tags": [],
@@ -12811,7 +12949,7 @@
     "tags": [
       "limited raids"
     ],
-    "locationText": "Dropped from Frigidara on legendary difficulty.\nCommunity tier reward from Frigidara on Legendary (requires 20,000,000,000 personal damage and 3,000,000,000,000 community damage)."
+    "locationText": "Dropped from Frigidara on legendary difficulty.\nCommunity tier reward from Frigidara on Legendary (requires 20,000,000,000 personal damage and 3,000,000,000,000 community damage).\nDropped from Hrysvalgur on easy difficulty."
   },
   "e.vyldas-supplicant-gugel": {
     "obtainable": true,
@@ -12850,6 +12988,15 @@
       "container"
     ],
     "locationText": "From Parchment of Irus' Love, crafted from:\n- 1 Red Irus' Fibula - Giant Bombeetle, Legendary\n- 1 Yellow Irus' Fibula - Demon Chaosoldier, Legendary\n- 1 Green Irus' Fibula - Grootslang, Legendary\n- 1 Blue Irus' Fibula - Xaphegorgh, Legendary\n- 1 Violet Irus' Fibula - Xarbruutu, Legendary\n- 5 Spell Focus - Holy - Purchased from the market (component / spell-focus) for 250 Crowns (Requires: Z4 Segment 4 on Easy, 20000 INT)"
+  },
+  "c.red-strident-dusk-mark": {
+    "obtainable": true,
+    "tags": [
+      "container",
+      "limited raids",
+      "limited-time"
+    ],
+    "locationText": "From Red-Orange Strident Dusk Chest, crafted from 5 Grey Strident Dusk Token - Hrysvalgur, Easy.\nFrom Red-Orange Strident Dusk Chest, which is purchased from the market (limited-time / strident-dusk) for 3 Void Crystals (Requires: Z1 Segment 1 on Easy)."
   },
   "e.earthshaker-reflex-sabatons": {
     "obtainable": true,
@@ -13212,10 +13359,11 @@
   "e.heroic-dusk-darts": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
   },
   "e.moswa-fur": {
     "obtainable": false,
@@ -13334,6 +13482,14 @@
       "limited-time"
     ],
     "locationText": "Previously available in the market (limited-time / morassma-set)."
+  },
+  "a.veteran-frostmanes-herdcult": {
+    "obtainable": true,
+    "tags": [
+      "limited raids",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 3 Frostmane's Herdcult\n- 25 Reindeer Token - Jolly Gelatin, Legendary\n- 25 Mounted Antlers - Jolly Gelatin, Legendary\n- 1 Reindeer Saddle"
   },
   "e.song-of-radiance-ring": {
     "obtainable": true,
@@ -14172,6 +14328,14 @@
       "limited raids"
     ],
     "locationText": "From Green Guild Kit II, which is from Mystery Guild Kit II, which is dropped from Vurdith the Green on legendary difficulty.\nPurchased from Guild Alchemist (Level IX+) for 5000 Crowns."
+  },
+  "e.strident-dusk-helmet": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Red Strident Dusk Mark\n- 1 Yellow Strident Dusk Mark\n- 1 Green Strident Dusk Mark\n- 1 Indigo Strident Dusk Mark\n\nPreviously available in the market (limited-time / strident-dusk-set)."
   },
   "u.greater-holy-resilience-potion": {
     "obtainable": false,
@@ -15505,6 +15669,15 @@
     ],
     "locationText": "Available at Guild Market (Level 19+ for 20000 Guild Coin)."
   },
+  "u.blue-indigo-strident-dusk-chest": {
+    "obtainable": true,
+    "tags": [
+      "limited raids",
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from 20 Grey Strident Dusk Token - Hrysvalgur, Easy.\nPurchased from the market (limited-time / strident-dusk) for 20 Void Crystals (Requires: Z1 Segment 1 on Easy)."
+  },
   "ru.algimannaz-rune-3": {
     "obtainable": true,
     "tags": [
@@ -15596,7 +15769,7 @@
       "limited raids",
       "market"
     ],
-    "locationText": "From Desolator's Spoils, crafted from 15 Prismatic Relic - crafted from 6 Prismatic Relic (Cladavian the Desolator, Easy).\nFrom Blue Daily Chest, which is daily login reward (days 21-25).\nDropped from Vurdith the Green on legendary difficulty.\nGuild tier reward from Vurdith the Green on Legendary (requires 500,000,000 personal damage and 25,000,000,000 guild community damage).\nPurchased from the market (daily bags / thursday) (Requires: Z1 Segment 1 on Easy)."
+    "locationText": "From Desolator's Spoils, crafted from 15 Prismatic Relic - crafted from 6 Prismatic Relic (Cladavian the Desolator, Easy).\nFrom Blue Daily Chest, which is daily login reward (days 21-25).\nDropped from Vurdith the Green on legendary difficulty.\nGuild tier reward from Vurdith the Green on Legendary (requires 500,000,000 personal damage and 25,000,000,000 guild community damage).\nPurchased from the market (daily-bags / thursday) for 3 Void Crystals (Requires: Z1 Segment 1 on Easy).\nPurchased from the market (daily bags / thursday) (Requires: Z1 Segment 1 on Easy)."
   },
   "u.oceanic-overwhelming-obliteration-potion": {
     "obtainable": true,
@@ -16200,6 +16373,15 @@
     ],
     "locationText": "Crafted from:\n- 1 Byhew Chest - Judah Jingse, Legendary\n- 6 Jingse Grub - Judah Jingse, Legendary\n- 1 Gold-Silked Chrysalis - Judah Jingse, Legendary"
   },
+  "c.indigo-strident-dusk-mark": {
+    "obtainable": true,
+    "tags": [
+      "container",
+      "limited raids",
+      "limited-time"
+    ],
+    "locationText": "From Blue-Indigo Strident Dusk Chest, crafted from 20 Grey Strident Dusk Token - Hrysvalgur, Easy.\nFrom Blue-Indigo Strident Dusk Chest, which is purchased from the market (limited-time / strident-dusk) for 20 Void Crystals (Requires: Z1 Segment 1 on Easy)."
+  },
   "u.lancer-starter-pack-iii": {
     "obtainable": true,
     "tags": [
@@ -16756,10 +16938,11 @@
   "e.reverent-titanslayer-band": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
   },
   "a.shear-slysa": {
     "obtainable": true,
@@ -16911,7 +17094,7 @@
       "limited raids",
       "limited-time"
     ],
-    "locationText": "From Yellow-Green Repentant Dusk Chest, crafted from 10 Grey Repenting Dusk Token - Hrysvalgur, Easy.\nFrom Yellow-Green Repentant Dusk Chest, which is purchased from the market (limited-time / repentant-dusk) for 10 Void Crystals (Requires: Z1 Segment 1 on Easy)."
+    "locationText": "From Yellow-Green Repentant Dusk Chest, crafted from 10 Grey Repenting Dusk Token - crafted from 1 Grey Strident Dusk Token (Hrysvalgur, Easy).\nFrom Yellow-Green Repentant Dusk Chest, which is purchased from the market (limited-time / repentant-dusk) for 10 Void Crystals (Requires: Z1 Segment 1 on Easy)."
   },
   "c.violet-demon-bindings": {
     "obtainable": true,
@@ -17397,10 +17580,11 @@
   "e.heroic-dusk-cuisses": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
   },
   "c.red-cloak": {
     "obtainable": true,
@@ -18039,7 +18223,7 @@
     "tags": [
       "limited raids"
     ],
-    "locationText": "Dropped from Hrysvalgur on easy difficulty.\nCommunity tier reward from Hrysvalgur on Easy (requires 100,000,000 personal damage and 25,000,000,000 community damage)."
+    "locationText": "Dropped from Hrysvalgur on easy difficulty.\nCommunity tier reward from Hrysvalgur on Easy (requires 100,000,000 personal damage and 25,000,000,000 community damage).\nCommunity tier reward from Hrysvalgur on Easy (requires 160,000,000 personal damage and 84,000,000,000 community damage)."
   },
   "ba.swashbuckler-banner": {
     "obtainable": false,
@@ -18484,10 +18668,11 @@
   "e.reverent-titanslayer-stone-staff": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
+    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
   },
   "e.jiggers-friend-vest": {
     "obtainable": true,
@@ -18729,19 +18914,21 @@
   "e.heroic-dusk-gauntlets": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
   },
   "c.indigo-heroic-dusk-mark": {
     "obtainable": true,
     "tags": [
       "container",
       "limited raids",
-      "limited-time"
+      "limited-time",
+      "recipe"
     ],
-    "locationText": "From Blue-Indigo Heroic Dusk Chest, crafted from 20 Grey Repenting Dusk Token - Hrysvalgur, Easy.\nFrom Blue-Indigo Heroic Dusk Chest, which was previously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "From Blue-Indigo Heroic Dusk Chest, crafted from 20 Grey Repenting Dusk Token - Hrysvalgur, Easy.\nFrom Blue-Indigo Heroic Dusk Chest, which was previously available in the market (limited-time / heroic-dusk-set).\nCrafted from 20 Grey Strident Dusk Token - Hrysvalgur, Easy."
   },
   "e.rara-shell-collection-shells": {
     "obtainable": true,
@@ -18777,12 +18964,28 @@
     ],
     "locationText": "Purchased from the market (component / spell-focus) for 250 Crowns (Requires: Z3 Segment 4 on Easy, 15000 INT)."
   },
+  "c.myksor-frostmane-boost-ii": {
+    "obtainable": true,
+    "tags": [
+      "limited raids",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 400 Reindeer Token - Jolly Gelatin, Legendary\n- 400 Mounted Antlers - Jolly Gelatin, Legendary\n- 60 Bottle of Nog - Jolly Gelatin, Legendary\n- 30 Redwinter Soapberry - Jolly Gelatin, Legendary\n- 100 Reindeer Saddle"
+  },
   "c.violet-vildmand-runic-focus": {
     "obtainable": true,
     "tags": [
       "raid"
     ],
     "locationText": "Dropped from Vildmand Horde on hard difficulty."
+  },
+  "e.strident-dusk-bolt": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Red Strident Dusk Mark\n- 1 Green Strident Dusk Mark\n- 1 Blue Strident Dusk Mark\n- 1 Indigo Strident Dusk Mark\n\nPreviously available in the market (limited-time / strident-dusk-set)."
   },
   "e.frostwarden-billy": {
     "obtainable": true,
@@ -19527,9 +19730,10 @@
     "tags": [
       "container",
       "limited raids",
-      "limited-time"
+      "limited-time",
+      "recipe"
     ],
-    "locationText": "From Blue-Indigo Heroic Dusk Chest, crafted from 20 Grey Repenting Dusk Token - Hrysvalgur, Easy.\nFrom Blue-Indigo Heroic Dusk Chest, which was previously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "From Blue-Indigo Heroic Dusk Chest, crafted from 20 Grey Repenting Dusk Token - Hrysvalgur, Easy.\nFrom Blue-Indigo Heroic Dusk Chest, which was previously available in the market (limited-time / heroic-dusk-set).\nCrafted from 20 Grey Strident Dusk Token - Hrysvalgur, Easy."
   },
   "u.nature-resilience-potion": {
     "obtainable": false,
@@ -20226,7 +20430,7 @@
       "container",
       "limited raids"
     ],
-    "locationText": "From Stor Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nFrom Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nDropped from Frigidara on legendary difficulty."
+    "locationText": "From Stor Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nFrom Vetrarbelgr, which is dropped from Hrysvalgur on easy difficulty.\nDropped from Frigidara on legendary difficulty.\nDropped from Hrysvalgur on easy difficulty."
   },
   "e.sinderklaz-gloves": {
     "obtainable": true,
@@ -20274,9 +20478,10 @@
     "tags": [
       "container",
       "limited raids",
-      "limited-time"
+      "limited-time",
+      "recipe"
     ],
-    "locationText": "From Red-Orange Heroic Dusk Chest, crafted from 5 Grey Repenting Dusk Token - Hrysvalgur, Easy.\nFrom Red-Orange Heroic Dusk Chest, which was previously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "From Red-Orange Heroic Dusk Chest, crafted from 5 Grey Repenting Dusk Token - crafted from 1 Grey Strident Dusk Token (Hrysvalgur, Easy).\nFrom Red-Orange Heroic Dusk Chest, which was previously available in the market (limited-time / heroic-dusk-set).\nCrafted from 5 Grey Strident Dusk Token - Hrysvalgur, Easy."
   },
   "e.circlet-of-barbaric-revenge": {
     "obtainable": true,
@@ -20406,10 +20611,11 @@
   "e.heroic-dusk-drake": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
   },
   "c.green-thick-fur": {
     "obtainable": true,
@@ -20544,7 +20750,7 @@
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from 5 Grey Repenting Dusk Token - Hrysvalgur, Easy.\nDropped from Jolly Gelatin on legendary difficulty.\nPreviously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "Crafted from 5 Grey Repenting Dusk Token - crafted from 1 Grey Strident Dusk Token (Hrysvalgur, Easy).\nDropped from Jolly Gelatin on legendary difficulty.\nPreviously available in the market (limited-time / heroic-dusk-set)."
   },
   "c.green-acheralan-bracer": {
     "obtainable": true,
@@ -21553,6 +21759,14 @@
     ],
     "locationText": "Given with the Master Seidr Class."
   },
+  "e.strident-dusk-sheet": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Green Strident Dusk Mark\n- 1 Blue Strident Dusk Mark\n- 1 Indigo Strident Dusk Mark\n\nPreviously available in the market (limited-time / strident-dusk-set)."
+  },
   "e.snowdrake-slaughterer-shield": {
     "obtainable": true,
     "tags": [
@@ -21905,10 +22119,11 @@
   "e.heroic-dusk-shield": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Green Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "Crafted from:\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
   },
   "u.orange-brewers-satchel": {
     "obtainable": true,
@@ -22175,10 +22390,11 @@
   "a.titanslayer-staffer": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n\nCrafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark"
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n\nCrafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark"
   },
   "e.fanghunters-stake-sender": {
     "obtainable": true,
@@ -22758,7 +22974,7 @@
     "tags": [
       "limited raids"
     ],
-    "locationText": "Dropped from Hrysvalgur on easy difficulty.\nCommunity tier reward from Hrysvalgur on Easy (requires 100,000,000 personal damage and 25,000,000,000 community damage)."
+    "locationText": "Dropped from Hrysvalgur on easy difficulty.\nCommunity tier reward from Hrysvalgur on Easy (requires 100,000,000 personal damage and 25,000,000,000 community damage).\nCommunity tier reward from Hrysvalgur on Easy (requires 160,000,000 personal damage and 84,000,000,000 community damage)."
   },
   "a.elven-nomad": {
     "obtainable": true,
@@ -23321,6 +23537,14 @@
     ],
     "locationText": "Available at Guild Market (Level 9+ for 4500 Guild Coin).\nLevel 10+ for 1100 Guild Coin."
   },
+  "a.sar-gazli-of-the-strident-dusk": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Red Strident Dusk Mark\n- 1 Orange Strident Dusk Mark\n- 1 Yellow Strident Dusk Mark\n- 1 Green Strident Dusk Mark\n- 1 Indigo Strident Dusk Mark"
+  },
   "e.tagwyren-rod": {
     "obtainable": true,
     "tags": [
@@ -23421,6 +23645,15 @@
     ],
     "locationText": "From Violet Guild Kit V, which is from Mystery Guild Kit V.\nFrom Blue Guild Kit V, which is from Mystery Guild Kit V.\nFrom Red Guild Kit V, which is from Mystery Guild Kit V.\nFrom Green Guild Kit V, which is from Mystery Guild Kit V.\nPurchased from Guild Alchemist (Level XVI+) for 2500 Guild Coin."
   },
+  "c.orange-strident-dusk-mark": {
+    "obtainable": true,
+    "tags": [
+      "container",
+      "limited raids",
+      "limited-time"
+    ],
+    "locationText": "From Red-Orange Strident Dusk Chest, crafted from 5 Grey Strident Dusk Token - Hrysvalgur, Easy.\nFrom Red-Orange Strident Dusk Chest, which is purchased from the market (limited-time / strident-dusk) for 3 Void Crystals (Requires: Z1 Segment 1 on Easy)."
+  },
   "u.transmuted-offence-potion": {
     "obtainable": true,
     "tags": [],
@@ -23461,6 +23694,14 @@
       "guild raid"
     ],
     "locationText": "Dropped from Tower Mimic on legendary difficulty."
+  },
+  "e.strident-dusk-gauntlets": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Orange Strident Dusk Mark\n- 1 Yellow Strident Dusk Mark\n- 1 Green Strident Dusk Mark\n- 1 Indigo Strident Dusk Mark\n\nPreviously available in the market (limited-time / strident-dusk-set)."
   },
   "e.paresthisy-legplates": {
     "obtainable": true,
@@ -23557,10 +23798,11 @@
   "a.krozana-titanslayer": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark"
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark"
   },
   "e.demonsbanes-cursed-gauntlets": {
     "obtainable": true,
@@ -25013,6 +25255,11 @@
     ],
     "locationText": "Crafted from 11 Elderberry Bushel - Attentive Perception drop."
   },
+  "c.reindeer-saddle": {
+    "obtainable": true,
+    "tags": [],
+    "locationText": ""
+  },
   "e.friskfingers-darts": {
     "obtainable": true,
     "tags": [
@@ -25352,6 +25599,14 @@
     ],
     "locationText": "Dropped from Xaphegorgh on hard difficulty."
   },
+  "a.bolthen-of-the-strident-dusk": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Red Strident Dusk Mark\n- 1 Orange Strident Dusk Mark\n- 1 Yellow Strident Dusk Mark\n- 1 Green Strident Dusk Mark\n- 1 Indigo Strident Dusk Mark\n\nCrafted from:\n- 1 Red Strident Dusk Mark\n- 1 Orange Strident Dusk Mark\n- 1 Yellow Strident Dusk Mark\n- 1 Green Strident Dusk Mark\n- 1 Blue Strident Dusk Mark"
+  },
   "a.galleymaid-mermaid": {
     "obtainable": true,
     "tags": [
@@ -25434,10 +25689,11 @@
   "e.heroic-dusk-ring": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
   },
   "e.skliros-punisher": {
     "obtainable": true,
@@ -26507,10 +26763,11 @@
   "e.heroic-dusk-sabatons": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
+    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n\nPreviously available in the market (limited-time / heroic-dusk-set)."
   },
   "dy.hunter-green-dye-vial": {
     "obtainable": true,
@@ -26729,10 +26986,11 @@
   "e.reverent-titanslayer-legplates": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
   },
   "u.seasonal-radish": {
     "obtainable": true,
@@ -27379,6 +27637,15 @@
     ],
     "locationText": "Triggered by the 9-piece Jigger's Friend set bonus on 20x attacks against Aquatic raids (1% chance), or the 9-piece Jigger's Delight set bonus on 20x attacks (0.2% chance, increased by 1.8% against Aquatic raids)."
   },
+  "c.blue-strident-dusk-mark": {
+    "obtainable": true,
+    "tags": [
+      "container",
+      "limited raids",
+      "limited-time"
+    ],
+    "locationText": "From Blue-Indigo Strident Dusk Chest, crafted from 20 Grey Strident Dusk Token - Hrysvalgur, Easy.\nFrom Blue-Indigo Strident Dusk Chest, which is purchased from the market (limited-time / strident-dusk) for 20 Void Crystals (Requires: Z1 Segment 1 on Easy)."
+  },
   "c.orange-unrefined-stone": {
     "obtainable": true,
     "tags": [
@@ -27625,6 +27892,14 @@
     ],
     "locationText": "Available at Guild Market (Level 3+ for 300 Crowns)."
   },
+  "a.strident-dusk-charger": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Red Strident Dusk Mark\n- 1 Orange Strident Dusk Mark\n- 1 Green Strident Dusk Mark\n\nCrafted from:\n- 1 Red Strident Dusk Mark\n- 1 Orange Strident Dusk Mark\n- 1 Yellow Strident Dusk Mark\n- 1 Blue Strident Dusk Mark\n- 1 Indigo Strident Dusk Mark"
+  },
   "e.oiled-leather-chest": {
     "obtainable": true,
     "tags": [
@@ -27717,9 +27992,10 @@
   "c.grey-repenting-dusk-token": {
     "obtainable": true,
     "tags": [
-      "limited raids"
+      "limited raids",
+      "recipe"
     ],
-    "locationText": "Dropped from Hrysvalgur on easy difficulty."
+    "locationText": "Crafted from 1 Grey Strident Dusk Token - Hrysvalgur, Easy.\nDropped from Hrysvalgur on easy difficulty."
   },
   "e.saint-kayas-mace": {
     "obtainable": true,
@@ -27810,10 +28086,11 @@
   "a.heroic-dusk-mage": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nCrafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark"
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark\n\nCrafted from:\n- 1 Red Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)"
   },
   "e.mortiday-visage": {
     "obtainable": true,
@@ -28350,10 +28627,11 @@
   "e.reverent-titanslayer-armet": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
+    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
   },
   "u.arthropod-annihilation-potion": {
     "obtainable": false,
@@ -28390,10 +28668,11 @@
   "e.reverent-titanslayer-solleret": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
+    "locationText": "Crafted from:\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n\nPreviously available in the market (limited-time / reverent-titanslayer-set)."
   },
   "e.shale-recurve-bow": {
     "obtainable": true,
@@ -29205,6 +29484,14 @@
     ],
     "locationText": "Trained at Practice Yard Level VII+ from 23 Formation Diagrams (Purchased from Practice Yard (Level V+) for 10000 Crowns), 15 Sergeant's Crops (Purchased from Practice Yard (Level VII+) for 50000 Crowns), 12 Basic Obstacles (Purchased from Practice Yard (Level I+) for 80 Crowns), and 11 Training Arms (Purchased from Recruitment Tent (Level I+) for 80 Crowns).\nTrained at Practice Yard Level IX+ from 15 Formation Diagrams (Purchased from Practice Yard (Level V+) for 10000 Crowns), 10 Sergeant's Crops (Purchased from Practice Yard (Level VII+) for 50000 Crowns), 8 Basic Obstacles (Purchased from Practice Yard (Level I+) for 80 Crowns), and 7 Training Arms (Purchased from Recruitment Tent (Level I+) for 80 Crowns)."
   },
+  "f.strident-dusk-i": {
+    "obtainable": true,
+    "tags": [
+      "limited-time",
+      "recipe"
+    ],
+    "locationText": "Crafted from:\n- 1 Red Strident Dusk Mark\n- 1 Orange Strident Dusk Mark\n- 1 Yellow Strident Dusk Mark\n- 1 Green Strident Dusk Mark\n- 1 Blue Strident Dusk Mark\n- 1 Indigo Strident Dusk Mark"
+  },
   "f.rear-offence-iii": {
     "obtainable": true,
     "tags": [
@@ -29748,10 +30035,11 @@
   "f.stone-titanslayers": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark"
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark"
   },
   "f.rangers-advance-ii": {
     "obtainable": true,
@@ -30393,10 +30681,11 @@
   "f.heroic-dusk": {
     "obtainable": true,
     "tags": [
+      "limited raids",
       "limited-time",
       "recipe"
     ],
-    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark\n- 1 Orange Heroic Dusk Mark\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark\n- 1 Blue Heroic Dusk Mark\n- 1 Indigo Heroic Dusk Mark"
+    "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark"
   },
   "f.fanciful-faeries-i": {
     "obtainable": false,
