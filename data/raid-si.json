@@ -3711,6 +3711,20 @@
         "lootExpansion": "No"
       },
       {
+        "name": "Jolly Gelatin 3.0",
+        "damageType": "Acid",
+        "weaknesses": "Dark, Poison",
+        "resistances": "Fire, Ice",
+        "topTier": "5,000,000,000",
+        "baseDmg": "0.8",
+        "formDmg": "0.65",
+        "bonusTiers": "None",
+        "onHitDrops": "KE1, KE3, KE5",
+        "summonerLoot": "None",
+        "hiddenLoot": "None",
+        "lootExpansion": "No"
+      },
+      {
         "name": "Serpent Soldier",
         "damageType": "Poison",
         "weaknesses": "Fire, Psychic",
