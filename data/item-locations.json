@@ -2688,7 +2688,7 @@
     "locationText": "Dropped from Demon Chaosoldier on easy difficulty."
   },
   "a.reliable-guild-servant": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "guild-recipe"
     ],
@@ -3473,7 +3473,7 @@
     "locationText": "Crafted from:\n- 30 Jingse Grub - Judah Jingse, Legendary\n- 1 Jingse Offering - Judah Jingse, Legendary\n\nCommunity tier reward from Judah Jingse on Legendary (requires 60,000,000,000 personal damage and 7,500,000,000,000 community damage)."
   },
   "a.ostarian-selkie": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "army-camp-recipe"
     ],
@@ -3851,7 +3851,7 @@
     "locationText": "Obtained from various sources throughout the game."
   },
   "a.aric-duskbane": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "army-camp-recipe"
     ],
@@ -5242,7 +5242,7 @@
     "locationText": "Crafted from:\n- 20 each of Blue/Indigo Frigidara Defence Banner - Frigidara, Legendary\n- 18 Mounting Blades - Frigidara, Legendary\n- 18 Thick-bound Cloth - Frigidara, Legendary\n- 18 Leather Straps - Frigidara, Legendary\n- 18 Lightmail - Frigidara, Legendary"
   },
   "c.guild-formation-cover-i": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "guild-recipe"
     ],
@@ -6308,7 +6308,7 @@
     "locationText": "Previously available in the market (limited-time / reodai-set)."
   },
   "c.rock-grub-husk": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "raid"
     ],
@@ -6939,7 +6939,7 @@
     "locationText": "From Red Naven Troop Draft Poster, which is from Samurai Starter Pack I, which is available as a cash purchase starter pack.\nFrom Red Naven Troop Draft Poster, which is from Mystery Troop Draft Poster I, which is from Blue Daily Chest, which is daily login reward (days 21-25).\nRecruited at Recruitment Tent Level II+ from 6 Basic Elixir Kits (Purchased from Recruitment Tent (Level I+) for 80 Crowns) and 9 Practice Dummies (Purchased from Recruitment Tent (Level II+) for 400 Crowns).\nRecruited at Recruitment Tent Level IV+ from 4 Basic Elixir Kits (Purchased from Recruitment Tent (Level I+) for 80 Crowns) and 6 Practice Dummies (Purchased from Recruitment Tent (Level II+) for 400 Crowns).\nRecruited at Recruitment Tent Level VI+ from 3 Basic Elixir Kits (Purchased from Recruitment Tent (Level I+) for 80 Crowns) and 5 Practice Dummies (Purchased from Recruitment Tent (Level II+) for 400 Crowns).\nRecruited at Recruitment Tent Level VIII+ from 2 Basic Elixir Kits (Purchased from Recruitment Tent (Level I+) for 80 Crowns) and 3 Practice Dummies (Purchased from Recruitment Tent (Level II+) for 400 Crowns).\nDropped from Minor Watcher in Z1 Segment 2 on Hard.\nDropped from Superior Watcher in Z1 Segment 2 on Hard and Legendary.\nDropped from Superior Watcher on easy difficulty."
   },
   "a.mautra": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "army-camp-recipe"
     ],
@@ -7059,7 +7059,7 @@
     "locationText": "Crafted from:\n- 1 Thunderbird's Rod\n- 3 Sinnamurgh Feather - Attentive Perception drop\n- 4 Elderberry Bushel - Attentive Perception drop"
   },
   "c.rock-grub-mandibles": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "raid"
     ],
@@ -8275,7 +8275,7 @@
     "locationText": "Given with the Wizard Class."
   },
   "e.threofor-spikes": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "guild-recipe"
     ],
@@ -8339,7 +8339,7 @@
     "locationText": "Previously available in the market (limited-time / stormshapers-set)."
   },
   "s.scroll-vildmand-horde": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "first-clear"
     ],
@@ -9442,7 +9442,7 @@
     "locationText": "Previously available in the market (limited-time / hatuumin-set)."
   },
   "e.kanitsume-blade": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "guild-recipe"
     ],
@@ -11620,7 +11620,7 @@
     "locationText": "Previously available in the market (limited-time / psyguard-bulwark-set)."
   },
   "c.incendiary-cocoon-silk": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "container",
       "guild raid",
@@ -11685,7 +11685,7 @@
     "locationText": "Dropped from Naga Risaldar on legendary difficulty.\nDropped from Superior Watcher on legendary difficulty."
   },
   "c.brew-of-physicality": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "container",
       "guild raid",
@@ -13096,7 +13096,7 @@
     "locationText": "Dropped from Guardian Golem in Z5p1 Segment 1 on Easy."
   },
   "s.scroll-xoggen": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "first-clear"
     ],
@@ -13508,7 +13508,7 @@
     "locationText": "Dropped from Lesser Tree Ent in Z1 Segment 1 on Hard.\nDropped from Lesser Tree Ent on easy difficulty."
   },
   "e.kanitsume-shield": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "guild-recipe"
     ],
@@ -14197,7 +14197,7 @@
     "locationText": "Dropped from Greater Ent on hard difficulty.\nDropped from Corrupted Golem in Z3 Segment 2 on Hard."
   },
   "s.scroll-naga-naavik": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "first-clear"
     ],
@@ -16109,7 +16109,7 @@
     "locationText": "Dropped from Frigidara on legendary difficulty."
   },
   "u.agliata-potion": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "guild-recipe"
     ],
@@ -17155,7 +17155,7 @@
     "locationText": "Crafted from:\n- 1 Thunderbird's Moccasins\n- 3 Sinnamurgh Feather - Attentive Perception drop\n- 4 Elderberry Bushel - Attentive Perception drop"
   },
   "a.frostling-pixie": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "army-camp-recipe"
     ],
@@ -17176,7 +17176,7 @@
     "locationText": "Dropped from Maroon Cannoneers in Z6 Segment 3 on Legendary."
   },
   "a.precise-guild-servant": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "guild-recipe"
     ],
@@ -17252,7 +17252,7 @@
     "locationText": "From Jingse Bhow, crafted from:\n- 10 Jingse Grub - Judah Jingse, Legendary\n- 6 Jingse Ward - Judah Jingse, Legendary\n\nFrom Jingse Ronshi, crafted from:\n- 30 Jingse Grub - Judah Jingse, Legendary\n- 1 Jingse Offering - Judah Jingse, Legendary"
   },
   "a.tunnel-hopping-miner": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "raid"
     ],
@@ -17622,7 +17622,7 @@
     "locationText": "Dropped from Greater Ent on hard difficulty.\nDropped from Corrupted Golem on hard difficulty."
   },
   "s.scroll-maroon-cannoneers": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "first-clear"
     ],
@@ -17965,7 +17965,7 @@
     "locationText": "Given with the Marauder Class."
   },
   "a.experienced-guild-servant": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "guild-recipe"
     ],
@@ -18905,7 +18905,7 @@
     "locationText": "February-only drop from the Giant Bombeetle raid on all difficulties."
   },
   "e.wapiti-antlers": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "guild-recipe"
     ],
@@ -19191,7 +19191,7 @@
     "locationText": "Available at Guild Market (Level 6+ for 150 Guild Coin)."
   },
   "s.scroll-burnet-pixies": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "guild-recipe"
     ],
@@ -20229,7 +20229,7 @@
     "locationText": "Dropped from Giant Bombeetle on legendary difficulty."
   },
   "e.velvet-cap": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "guild-recipe"
     ],
@@ -20462,7 +20462,7 @@
     "locationText": "From Wizard Starter Pack I, which is available as a cash purchase starter pack."
   },
   "e.hammerclaw-warhammer": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "guild-recipe"
     ],
@@ -22045,7 +22045,7 @@
     "locationText": "Dropped from Giant Bombeetle in Z5 Segment 1 on Hard."
   },
   "e.hammerclaw-tower-shield": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "guild-recipe"
     ],
@@ -22255,7 +22255,7 @@
     "locationText": "Attentive Perception drop."
   },
   "a.peisnoe": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "army-camp-recipe"
     ],
@@ -23188,7 +23188,7 @@
     "locationText": "Dropped from Icy Whelp Siplada on easy and hard difficulties."
   },
   "e.urvogel-feathers": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "guild-recipe"
     ],
@@ -23610,7 +23610,7 @@
     "locationText": "Crafted at Guild Alchemist Level X+ from:\n- 1 Hammerclaw Boots - crafted at Guild Alchemist Level IV+ from 1 Crestaceo Boots (Available at Guild Market (Level 2+ for 400 Crowns)) and 2 Lesser Tank Token (Purchased from Guild Alchemist (Guild Alchemist IV) for 250 Guild Coin)\n- 2 Greater Tank Token - Purchased from Guild Alchemist (Guild Alchemist X) for 1000 Guild Coin"
   },
   "a.psychoid-guild-guardian": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "guild-recipe"
     ],
@@ -25764,7 +25764,7 @@
     "locationText": "Crafted from:\n- 1 Meftet's Claws\n- 3 Sinnamurgh Feather - Attentive Perception drop\n- 5 Elderberry Bushel - Attentive Perception drop"
   },
   "c.brew-of-mysticism": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "container",
       "guild raid",
@@ -25846,7 +25846,7 @@
     "locationText": "Dropped from Cladavian the Desolator on easy difficulty."
   },
   "a.duskbane-risen": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "army-camp-recipe"
     ],
@@ -26618,7 +26618,7 @@
     "locationText": "Dropped from Marauding Mercenaries on easy difficulty."
   },
   "c.brew-of-magics": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "container",
       "guild raid",
@@ -26628,7 +26628,7 @@
     "locationText": "From Green Guild Kit II, which is from Mystery Guild Kit II, which is dropped from Vurdith the Green on legendary difficulty.\nFrom Yellow Guild Kit II, which is from Mystery Guild Kit II, which is dropped from Vurdith the Green on legendary difficulty.\nFrom Orange Guild Kit II, which is from Mystery Guild Kit II, which is dropped from Vurdith the Green on legendary difficulty.\nPurchased from Guild Alchemist (Level VII+) for 3000 Crowns."
   },
   "s.scroll-mirgoda": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "first-clear"
     ],
@@ -29218,7 +29218,7 @@
     "locationText": "Dropped from Sentry Ghoul on easy difficulty."
   },
   "f.duskbanes-command-i": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "army-camp-recipe"
     ],
@@ -30172,7 +30172,7 @@
     "locationText": "Crafted from:\n- 1 Siegebreaker I - Sand Wyrm, all difficulties\n- 8 Red Vildmand Runic Focus - Vildmand Horde, Hard\n- 1 Green Vildmand Runic Focus - Vildmand Horde, Z6 Segment 4, Hard\n- 8 Blue Vildmand Runic Focus - Vildmand Horde, Hard\n- 8 Violet Vildmand Runic Focus - Vildmand Horde, Hard"
   },
   "f.soulful-sirens-i": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "army-camp-recipe"
     ],
@@ -30688,7 +30688,7 @@
     "locationText": "Crafted from:\n- 1 Red Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Orange Heroic Dusk Mark - crafted from 5 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Yellow Heroic Dusk Mark\n- 1 Green Heroic Dusk Mark - crafted from 10 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Blue Heroic Dusk Mark - crafted from 20 Grey Strident Dusk Token (Hrysvalgur, Easy)\n- 1 Indigo Heroic Dusk Mark"
   },
   "f.fanciful-faeries-i": {
-    "obtainable": false,
+    "obtainable": true,
     "tags": [
       "army-camp-recipe"
     ],
