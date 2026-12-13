@@ -1132,14 +1132,14 @@
         "damageType": "Physical",
         "weaknesses": "Physical, Dark, Ice",
         "resistances": "Magic, Fire, Nature, Psychic",
-        "topTier": "?",
+        "topTier": "10,125,000",
         "baseDmg": "6.5",
         "formDmg": "6",
-        "bonusTiers": "?",
-        "onHitDrops": "?",
-        "summonerLoot": "?",
-        "hiddenLoot": "?",
-        "lootExpansion": "?"
+        "bonusTiers": "DV6, DV7",
+        "onHitDrops": "None",
+        "summonerLoot": "SL2",
+        "hiddenLoot": "SK2",
+        "lootExpansion": "No"
       }
     ],
     "guild": [
