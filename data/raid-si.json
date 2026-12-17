@@ -3261,6 +3261,20 @@
         "lootExpansion": "No"
       },
       {
+        "name": "Frigidara 3.0",
+        "damageType": "Ice",
+        "weaknesses": "Physical, Magic, Fire",
+        "resistances": "Poison, Psychic",
+        "topTier": "120,000,000,000",
+        "baseDmg": "0.8",
+        "formDmg": "0.7",
+        "bonusTiers": "None",
+        "onHitDrops": "KE1, KE3, KE5, KE7",
+        "summonerLoot": "None",
+        "hiddenLoot": "None",
+        "lootExpansion": "No"
+      },
+      {
         "name": "Skliros",
         "damageType": "Dark",
         "weaknesses": "Holy",
