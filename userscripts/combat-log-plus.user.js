@@ -3,7 +3,7 @@
 // @namespace    https://github.com/MattiasKDev
 // @author       infinity
 // @description  Adds passive damage-taken breakdowns to raid battle logs.
-// @version      2026.11.02.3
+// @version      2026.12.22
 // @match        https://play.dragonsofthevoid.com/*
 // @run-at       document-start
 // @grant        unsafeWindow
@@ -84,10 +84,6 @@
         return Number.isFinite(parsed) ? parsed : null;
     };
     const pct = value => `${(value * 100).toFixed(2)}%`;
-    const pctRange = (low, high) => {
-        const format = value => `${value < 0 ? '-' : ''}${pct(Math.abs(value))}`;
-        return `${format(Math.min(low, high))} to ${format(Math.max(low, high))}`;
-    };
     const statText = value => Number.isFinite(value) ? formatPrecise(value) : '?';
     const formatNumber = value => Number.isFinite(value)
         ? Math.round(value).toLocaleString('en-US')
@@ -762,6 +758,45 @@
             .dotv-clp-lines > span { min-width: 0; }
             .dotv-clp-label { color: #d7ad6b; }
             .dotv-clp-value { color: #ffe0a0; }
+            .dotv-clp-damage-row {
+                display: grid;
+                grid-column: 1 / -1;
+                grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 0.75fr);
+                column-gap: 4px;
+                padding: 0 4px;
+            }
+            .dotv-clp-damage-row > span { min-width: 0; }
+            .dotv-clp-damage-row > :last-child { text-align: right; }
+            .dotv-clp-source:not(:first-child) { margin-top: 5px; }
+            .dotv-clp-source > span,
+            .dotv-clp-total > span { color: #ffe5ab; font-weight: 600; }
+            .dotv-clp-step > .dotv-clp-label {
+                position: relative;
+                padding-left: 17px;
+            }
+            .dotv-clp-step > .dotv-clp-label::before {
+                content: "";
+                position: absolute;
+                top: -1px;
+                bottom: 0;
+                left: 4px;
+                border-left: 1px solid #946f43;
+            }
+            .dotv-clp-step:last-child > .dotv-clp-label::before,
+            .dotv-clp-step:has(+ :not(.dotv-clp-step)) > .dotv-clp-label::before { bottom: 50%; }
+            .dotv-clp-step > .dotv-clp-label::after {
+                content: "";
+                position: absolute;
+                left: 4px;
+                top: 50%;
+                width: 9px;
+                border-top: 1px solid #946f43;
+            }
+            .dotv-clp-combined, .dotv-clp-step + .dotv-clp-total {
+                border-top: 1px solid rgba(215, 173, 107, 0.36);
+                margin-top: 4px;
+                padding-top: 3px;
+            }
             .dotv-clp-note {
                 color: #cdbd8b;
                 white-space: normal;
@@ -916,10 +951,45 @@
         return resistanceDetails(damage, damageType, raid).value;
     }
 
-    function defenseText() {
-        return statsSnapshot && Number.isFinite(statsSnapshot.defense)
-            ? ` ${formatNumber(statsSnapshot.defense)}`
-            : '';
+    function appendDefenceSteps(lines, base, abilityDamage, defense, abilityStart, abilityParts) {
+        if (!Number.isFinite(defense) || defense < 1) {
+            lines.splice(abilityStart, 0, { kind: 'step', label: 'Defence', change: 'Unavailable', result: '' });
+            return null;
+        }
+
+        // Marked raid damage bypasses Defence. Round once after combining the two amounts.
+        const multiplier = defense ** (-1 / 9);
+        const defended = base * multiplier;
+        const total = defended + abilityDamage;
+        // Ignore floating-point noise at exact breakpoints (e.g. 262,144 DEF).
+        const nearest = Math.round(total);
+        const rounded = Math.abs(total - nearest) <= 8 * Number.EPSILON * total ? nearest : Math.ceil(total);
+        const added = Math.max(0, rounded - total);
+        // Keep small fractions visible when two decimals would hide a rounding step.
+        const digits = added > 0 && (added < 0.005 || added > 0.995) ? 6 : 2;
+        const format = value => value.toLocaleString('en-US', { maximumFractionDigits: digits });
+        // Display Defence under the base hit, before the separately marked raid abilities.
+        lines.splice(abilityStart, 0, {
+            kind: 'step',
+            label: `Defence ${formatNumber(defense)}`,
+            change: `${multiplier < 1 ? '-' : ''}${pct(1 - multiplier)}`,
+            result: format(defended)
+        });
+        if (abilityParts.length) {
+            lines.push({
+                kind: 'combined',
+                label: 'Combined',
+                change: [defended, ...abilityParts].map(format).join(' + '),
+                result: format(total)
+            });
+        }
+        lines.push({
+            kind: 'total',
+            label: 'Rounding',
+            change: `+${format(added)}`,
+            result: formatNumber(rounded)
+        });
+        return rounded;
     }
 
     function playerReductionFactor(reductionMods) {
@@ -927,6 +997,28 @@
             const reduction = normalizePercent(mod.amount);
             return reduction == null ? factor : factor * (1 - reduction);
         }, 1);
+    }
+
+    function appendAbilityLines(lines, group, reductions, adjusted) {
+        lines.push({
+            kind: 'source',
+            label: `${group.label}${group.type ? ` (${titleCase(group.type)})` : ''}`,
+            change: group.count > 1 ? `${group.count} hits` : '',
+            result: formatDamage(group.amount)
+        });
+        // These intermediate values are for display only. Keep the original adjusted total.
+        let running = group.amount;
+        for (const [index, mod] of reductions.entries()) {
+            const reduction = normalizePercent(mod.amount);
+            if (reduction == null) continue;
+            running *= 1 - reduction;
+            lines.push({
+                kind: 'step',
+                label: playerDamageReductionName(mod),
+                change: `-${pct(reduction)}`,
+                result: formatPrecise(index === reductions.length - 1 ? adjusted : running)
+            });
+        }
     }
 
     function groupPlayerDamageMods(mods, raid, fallbackDamageType) {
@@ -1392,20 +1484,21 @@
         if (resistanceAlteringAbility) {
             if (resistanceUnverified) {
                 notes.push(`${resistanceAlteringAbility.name}: ${resistanceAlteringAbility.desc.replace(/^-/, '').trim()}`);
-                notes.push('Ice resistance data is unavailable; Defence reduction is not inferred.');
+                notes.push('Ice resistance data is unavailable. Cannot calculate damage after Defence.');
             }
             const supporters = (raid.raidAbilities || []).find(ability => norm(ability.id) === 'summoned supporters');
             if (supporters) notes.push(`${supporters.name}: ${supporters.desc.replace(/^-/, '').replace(/\n-/g, ' ').trim()}`);
         }
 
         if (raid && baseDamageValue != null) {
-            lines.push({ label: `Base${baseDamageType ? ` ${titleCase(baseDamageType)}` : ''}`, change: '', result: formatPrecise(baseDamageValue) });
+            lines.push({ kind: 'source', label: `Base${baseDamageType ? ` ${titleCase(baseDamageType)}` : ''}`, change: '', result: formatPrecise(baseDamageValue) });
             let baseDamage = baseDamageValue;
             const resistance = resistanceInfo.value;
             if (resistance != null) {
                 if (resistanceAlteringAbility) {
-                    lines.push({ label: 'Ice Resistance', change: pct(resistanceInfo.before), result: '' });
+                    lines.push({ kind: 'step', label: 'Ice Resistance', change: pct(resistanceInfo.before), result: '' });
                     lines.push({
+                        kind: 'step',
                         label: resistanceAlteringAbility.name,
                         change: `-${(resistanceInfo.penalty * 100).toFixed(2)} percentage points`,
                         result: `${pct(resistance)} Ice resistance`
@@ -1413,6 +1506,7 @@
                 }
                 baseDamage *= 1 - resistance;
                 lines.push({
+                    kind: 'step',
                     label: `${resistanceAlteringAbility ? 'Effective ' : ''}${titleCase(baseDamageType)} Resistance`,
                     change: `${resistance < 0 ? '+' : '-'}${pct(Math.abs(resistance))}`,
                     result: formatPrecise(baseDamage)
@@ -1431,6 +1525,7 @@
             if (reduction == null) continue;
             if (hasBaseDamage) baseHitBeforeDefence *= 1 - reduction;
             lines.push({
+                kind: hasBaseDamage ? 'step' : '',
                 label: playerDamageReductionName(mod),
                 change: `-${pct(reduction)}`,
                 result: hasBaseDamage ? formatPrecise(baseHitBeforeDefence) : '?'
@@ -1438,45 +1533,30 @@
         }
         if (hasBaseDamage) {
             if (damage.evadedAttack) {
-                lines.push({ label: 'Base Attack', change: '', result: 'attack evaded' });
+                lines.push({ kind: 'step', label: 'Base Attack', change: '', result: 'attack evaded' });
             } else {
                 baseBeforeDefence = baseHitBeforeDefence;
             }
         }
 
+        const abilityStart = lines.length;
+        const abilityParts = [];
         let undefendedAbilityDamage = 0;
         for (const group of groupPlayerDamageMods(abilityPlayerDamageMods, raid, baseDamageType)) {
             if (group.amount <= 0) continue;
             // Extra strikes and other raid abilities use their returned marked amounts.
             // Reconstructing them from the base hit discards ability-specific damage.
             const adjusted = group.amount * reductionFactor;
-            const abilityLine = {
-                label: `${group.label}${group.type ? ` ${titleCase(group.type)}` : ''}`,
-                change: group.count > 1 ? `${formatDamage(group.amount)} (${group.count} hits)` : formatDamage(group.amount),
-                result: reductionFactor !== 1 ? formatPrecise(adjusted) : ''
-            };
-            lines.push(abilityLine);
+            appendAbilityLines(lines, group, allReductionMods, adjusted);
+            abilityParts.push(adjusted);
             undefendedAbilityDamage += adjusted;
         }
 
-        const damageBeforeDefence = baseBeforeDefence;
-        const observedDamageBeforeDefence = finalDamage == null
-            ? null
-            : Math.max(0, finalDamage - directPlayerDamageTotal - undefendedAbilityDamage);
+        const roundedDamage = baseBeforeDefence > 0
+            ? appendDefenceSteps(lines, baseBeforeDefence, undefendedAbilityDamage, statsSnapshot?.defense, abilityStart, abilityParts)
+            : null;
 
-        if (!resistanceUnverified && observedDamageBeforeDefence > 0 && damageBeforeDefence > 0) {
-            const highDamage = observedDamageBeforeDefence;
-            const lowDamage = Math.max(0, observedDamageBeforeDefence - 1);
-            const lowReduction = Math.max(0, 1 - highDamage / damageBeforeDefence);
-            const highReduction = 1 - lowDamage / damageBeforeDefence;
-            lines.push({
-                label: `Defence${defenseText()}`,
-                change: pctRange(lowReduction, highReduction),
-                result: formatPrecise(observedDamageBeforeDefence)
-            });
-        }
-
-        if (damage.evadedAttack && (!observedDamageBeforeDefence || observedDamageBeforeDefence <= 0)) {
+        if (damage.evadedAttack && (finalDamage == null || finalDamage <= directPlayerDamageTotal + undefendedAbilityDamage)) {
             lines.push({
                 label: 'Final',
                 change: '',
@@ -1500,8 +1580,13 @@
             });
         }
 
-        if (finalDamage != null && (abilityAction || resistanceAlteringAbility || abilityPlayerDamageMods.length > 0 || directPlayerDamageTotal > 0)) {
+        // The server's total remains authoritative if stats are missing or out of date.
+        const hasDamageDetails = baseBeforeDefence > 0 || abilityAction || resistanceAlteringAbility
+            || abilityPlayerDamageMods.length > 0 || directPlayerDamageTotal > 0;
+        const roundingIsFinal = roundedDamage === finalDamage && !directPlayerDamageMods.length;
+        if (finalDamage != null && hasDamageDetails && !roundingIsFinal) {
             lines.push({
+                kind: 'total',
                 label: 'Final Taken',
                 change: '',
                 result: formatDamage(finalDamage)
@@ -1718,16 +1803,21 @@
         const lines = document.createElement('div');
         lines.className = 'dotv-clp-lines';
         for (const row of breakdown.lines || []) {
+            const container = row.kind ? document.createElement('div') : lines;
+            if (row.kind) {
+                container.className = `dotv-clp-damage-row dotv-clp-${row.kind}`;
+                lines.appendChild(container);
+            }
             const label = document.createElement('span');
             label.className = 'dotv-clp-label';
             label.textContent = `${row.label}:`;
             const change = document.createElement('span');
             change.className = 'dotv-clp-value';
-            change.textContent = !row.change && row.result ? `-> ${row.result}` : row.change;
+            change.textContent = !row.kind && !row.change && row.result ? `-> ${row.result}` : row.change;
             const result = document.createElement('span');
             result.className = 'dotv-clp-value';
-            result.textContent = row.change && row.result ? `-> ${row.result}` : '';
-            lines.append(label, change, result);
+            result.textContent = (row.kind || row.change) && row.result ? `-> ${row.result}` : '';
+            container.append(label, change, result);
         }
         panel.appendChild(lines);
 
